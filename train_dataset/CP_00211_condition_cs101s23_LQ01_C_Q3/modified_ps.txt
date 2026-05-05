@@ -1,0 +1,7 @@
+Write a program that accepts a number n from the user and performs the following operations:
+
+* If n is negative and even, compute n/2 and print the result.
+* If n is negative and odd, print the square of n.
+* If n is positive and even, compute n/3 and print the result.
+* If n is positive and odd, print the cube of n.
+* If n is zero, print the number 0 two times, i.e., print 00.

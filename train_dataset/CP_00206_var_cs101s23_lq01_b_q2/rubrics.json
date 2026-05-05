@@ -1,0 +1,138 @@
+[
+    {
+        "id": 108,
+        "description": "Quality and number of Comments",
+        "is_ai_grading_available": false,
+        "title": "Comments",
+        "program": 51,
+        "Ratings": [
+            {
+                "id": 223,
+                "description": "Ok Commented or Ok Formatted",
+                "marks": 1.0,
+                "title": "B",
+                "criteria": 108
+            },
+            {
+                "id": 224,
+                "description": "Poor Comments and Formatting",
+                "marks": 0.0,
+                "title": "C",
+                "criteria": 108
+            },
+            {
+                "id": 222,
+                "description": "Well Commented and Formatted",
+                "marks": 2.0,
+                "title": "A",
+                "criteria": 108
+            }
+        ]
+    },
+    {
+        "id": 109,
+        "description": "Quality of Variable Names",
+        "is_ai_grading_available": false,
+        "title": "Variable names",
+        "program": 51,
+        "Ratings": [
+            {
+                "id": 225,
+                "description": "Good variable names",
+                "marks": 2.0,
+                "title": "A",
+                "criteria": 109
+            },
+            {
+                "id": 226,
+                "description": "Ok Variable Name",
+                "marks": 1.0,
+                "title": "B",
+                "criteria": 109
+            },
+            {
+                "id": 227,
+                "description": "Poor Variable Names",
+                "marks": 0.0,
+                "title": "C",
+                "criteria": 109
+            }
+        ]
+    },
+    {
+        "id": 110,
+        "description": "Correct I/O incl. Format",
+        "is_ai_grading_available": false,
+        "title": "Criteria 4",
+        "program": 51,
+        "Ratings": [
+            {
+                "id": 228,
+                "description": "I/O Handled correctly",
+                "marks": 1.0,
+                "title": "A",
+                "criteria": 110
+            },
+            {
+                "id": 229,
+                "description": "Error in I/O",
+                "marks": 0.0,
+                "title": "B",
+                "criteria": 110
+            }
+        ]
+    },
+    {
+        "id": 111,
+        "description": "Correctness of Answer",
+        "is_ai_grading_available": false,
+        "title": "Criteria 5",
+        "program": 51,
+        "Ratings": [
+            {
+                "id": 230,
+                "description": "Final answer completely correct",
+                "marks": 2.0,
+                "title": "A",
+                "criteria": 111
+            },
+            {
+                "id": 232,
+                "description": "Code completely wrong",
+                "marks": 0.0,
+                "title": "C",
+                "criteria": 111
+            },
+            {
+                "id": 231,
+                "description": "Individual Fractions have wrong datatype (int instead of float), or some other mistake",
+                "marks": 1.0,
+                "title": "B",
+                "criteria": 111
+            }
+        ]
+    },
+    {
+        "id": 107,
+        "description": "E.g. Use of functions beyond what was instructed or any other code quality",
+        "is_ai_grading_available": false,
+        "title": "Any other Code quality",
+        "program": 51,
+        "Ratings": [
+            {
+                "id": 220,
+                "description": "Modularity, Extra Functions Defined",
+                "marks": 1.0,
+                "title": "A",
+                "criteria": 107
+            },
+            {
+                "id": 221,
+                "description": "No Extra Things",
+                "marks": 0.0,
+                "title": "B",
+                "criteria": 107
+            }
+        ]
+    }
+]

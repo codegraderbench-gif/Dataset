@@ -1,0 +1,77 @@
+Criterion Title,criterion 5,criterion 5,criterion 5,criterion 6,criterion 6,criterion 6,criterion 7,criterion 7,criterion 7,criterion 8,criterion 8,criterion 8,criterion 9,criterion 9,criterion 9,criterion 1,criterion 1,criterion 1,criterion 2,criterion 2,criterion 2,criterion 3,criterion 3,criterion 3,criterion 4,criterion 4,criterion 4,criterion 10,criterion 10,criterion 10
+Criterion Description,Accepting words character by character,Accepting words character by character,Accepting words character by character,Checking the first letter of a word,Checking the first letter of a word,Checking the first letter of a word,Letter case,Letter case,Letter case,Checking Abbreviation,Checking Abbreviation,Checking Abbreviation,function: returning value,function: returning value,function: returning value,Declaration of variables,Declaration of variables,Declaration of variables,Accepting input,Accepting input,Accepting input,Passing input to isValidAbbreviation function,Passing input to isValidAbbreviation function,Passing input to isValidAbbreviation function,isValidAbbreviation function Declaration,isValidAbbreviation function Declaration,isValidAbbreviation function Declaration,main: Print Yes or No,main: Print Yes or No,main: Print Yes or No
+Rating Title,A,B,C,A,B,C,A,B,C,A,B,C,A,B,C,A,B,C,A,B,C,A,B,C,A,B,C,A,B,C
+Rating Description,"Correctly implemented a loop which accepts the sequence as input, character by character till a '\n' is encountered",some issue,major issue,Correctly implements an algorithm for checking the first letter of a word,some issue,major isuue,Correctly checks the case of a letter and changing it accordingly,some issue,major issue,Correctly integrating the above conditions to check whether the abbreviation is valid or not.,some issue,major issue,Correctly returns True or False. Should return false if more than four words in the sentence.,some issue,major issue,correctly declares the four character variables in the main,some issue,major issue,correctly accepts the four character variables as input in the main,some issue,major issue,Correctly passes the four inputs to the isValidAbbreviation function,some issue,major issue,Correctly declares the isValidAbbreviation function,some issue,major issue,Correctly prints yes or no according to the function output,some issue,major issue
+Rating marks,2.0,1.0,0.0,1.0,0.5,0.0,1.0,0.5,0.0,2.0,1.0,0.0,1.0,0.5,0.0,1.0,0.5,0.0,1.0,0.5,0.0,3.0,1.5,0.0,3.0,1.5,0.0,1.0,0.5,0.0
+Student,is rated,is rated,is rated,is rated,is rated,is rated,is rated,is rated,is rated,is rated,is rated,is rated,is rated,is rated,is rated,is rated,is rated,is rated,is rated,is rated,is rated,is rated,is rated,is rated,is rated,is rated,is rated,is rated,is rated,is rated
+24b0018@iitb.ac.in,1,0,0,0,0,1,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0
+24b0640@iitb.ac.in,0,1,0,0,1,0,0,0,1,0,0,1,0,1,0,1,0,0,1,0,0,1,0,0,1,0,0,0,1,0
+24b0023@iitb.ac.in,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,1,0,0,1,0,0,1,0,0,1,0,0,0,1,0
+24b0673@iitb.ac.in,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1
+24b0633@iitb.ac.in,1,0,0,0,1,0,0,0,1,0,1,0,0,1,0,1,0,0,1,0,0,0,1,0,0,1,0,1,0,0
+24b0051@iitb.ac.in,1,0,0,0,0,1,1,0,0,0,0,1,0,0,1,1,0,0,1,0,0,1,0,0,1,0,0,0,1,0
+24b0659@iitb.ac.in,1,0,0,1,0,0,1,0,0,0,0,1,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0,0,1,0
+24b0657@iitb.ac.in,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1
+24b0014@iitb.ac.in,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,1,0,0,1,0,0,0,0,1,0,0,1,0,0,1
+24b1503@iitb.ac.in,0,1,0,0,1,0,1,0,0,1,0,0,0,1,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0
+24b0054@iitb.ac.in,1,0,0,0,0,1,0,0,1,0,0,1,0,0,1,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0
+24b0653@iitb.ac.in,0,1,0,0,1,0,1,0,0,0,0,1,1,0,0,0,0,1,0,0,1,0,0,1,0,1,0,1,0,0
+24b0652@iitb.ac.in,1,0,0,0,0,1,0,0,1,0,0,1,0,1,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0
+24b0005@iitb.ac.in,0,0,1,1,0,0,0,0,0,0,0,1,1,0,0,1,0,0,1,0,0,0,0,1,0,0,1,0,0,1
+21d100011@iitb.ac.in,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,1,0,1,0,0,0,0,1,1,0,0,0,0,1
+24b0666@iitb.ac.in,1,0,0,1,0,0,1,0,0,1,0,0,0,0,1,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0
+24b0629@iitb.ac.in,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,1,0,0,1,0,0,0,1,0,0,1,0,0,1
+24b0072@iitb.ac.in,0,0,1,0,1,0,0,1,0,0,0,1,0,0,1,1,0,0,1,0,0,1,0,0,1,0,0,0,0,1
+24b0059@iitb.ac.in,0,0,1,1,0,0,1,0,0,0,1,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0
+24b0011@iitb.ac.in,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1
+24b0071@iitb.ac.in,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0
+24b0029@iitb.ac.in,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0
+24b0060@iitb.ac.in,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0
+24b0028@iitb.ac.in,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0
+24b0625@iitb.ac.in,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0
+24b0048@iitb.ac.in,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,1,0,0,0,0,1
+24b0077@iitb.ac.in,0,1,0,0,1,0,0,0,1,0,1,0,0,1,0,1,0,0,1,0,0,1,0,0,1,0,0,0,1,0
+24b0037@iitb.ac.in,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0
+23b1843@iitb.ac.in,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1
+24b0053@iitb.ac.in,1,0,0,0,1,0,1,0,0,0,1,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0
+24b0638@iitb.ac.in,1,0,0,1,0,0,0,1,0,0,1,0,0,1,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0
+24b0648@iitb.ac.in,1,0,0,0,1,0,1,0,0,0,0,1,0,0,1,1,0,0,1,0,0,1,0,0,1,0,0,0,0,1
+24b0626@iitb.ac.in,0,1,0,0,0,1,0,0,1,0,0,1,1,0,0,0,0,1,0,0,1,0,1,0,0,1,0,1,0,0
+24b0624@iitb.ac.in,0,1,0,0,0,1,0,0,1,0,0,1,0,0,1,1,0,0,1,0,0,0,0,1,0,1,0,0,0,1
+24b0058@iitb.ac.in,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,1,0,0,1,0,0,0,0,1,0,0,1,0,0,1
+24b0674@iitb.ac.in,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1
+24b0003@iitb.ac.in,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1
+24b0001@iitb.ac.in,1,0,0,0,0,1,0,0,1,0,0,1,0,0,1,1,0,0,1,0,0,1,0,0,1,0,0,0,1,0
+24b0620@iitb.ac.in,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0
+24b0604@iitb.ac.in,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,1,0,0,0,0,1
+24b0055@iitb.ac.in,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0
+24b0602@iitb.ac.in,1,0,0,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1
+24b0669@iitb.ac.in,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,1,0,0,1,0,0,0,0,1,0,0,1,0,0,1
+24b0658@iitb.ac.in,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1
+24b0660@iitb.ac.in,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,1,0,0
+24b0661@iitb.ac.in,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,1,0,0,0,1
+24b0004@iitb.ac.in,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1
+24b0671@iitb.ac.in,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1
+24b0022@iitb.ac.in,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,1,0,0,1,0,0,1,0,0,1,0,0,0,1,0
+24b0073@iitb.ac.in,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1
+24b0655@iitb.ac.in,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,1,0,0,1,0,0,0,1,0,1,0,0,0,1
+24b0009@iitb.ac.in,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1
+24b0616@iitb.ac.in,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1
+24b0623@iitb.ac.in,0,1,0,0,0,1,0,0,1,0,0,1,0,0,1,1,0,0,1,0,0,1,0,0,1,0,0,0,0,1
+24b0654@iitb.ac.in,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,1,0,0,1,0,0,0,0,1,0,0,1,0,0,1
+24b0044@iitb.ac.in,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1
+24b0614@iitb.ac.in,0,1,0,0,0,1,0,0,1,0,0,1,0,0,1,1,0,0,0,1,0,0,0,1,0,1,0,0,0,1
+24b0641@iitb.ac.in,0,1,0,0,1,0,1,0,0,0,1,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0,0,1,0
+24b0078@iitb.ac.in,1,0,0,0,1,0,0,1,0,1,0,0,0,1,0,1,0,0,1,0,0,1,0,0,1,0,0,0,1,0
+24b0046@iitb.ac.in,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0
+24b0611@iitb.ac.in,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1
+24b0676@iitb.ac.in,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,1,0,0,1,0,0,0,0,1,1,0,0,0,0,1
+24b0665@iitb.ac.in,0,1,0,0,0,1,1,0,0,0,1,0,0,1,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0
+24b0015@iitb.ac.in,1,0,0,0,1,0,0,0,1,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0
+24b0025@iitb.ac.in,0,0,1,0,1,0,0,1,0,0,1,0,0,1,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0
+24b0033@iitb.ac.in,1,0,0,0,1,0,1,0,0,0,0,1,0,1,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0
+24b0042@iitb.ac.in,0,0,1,0,0,1,1,0,0,0,0,1,0,1,0,1,0,0,1,0,0,0,0,1,0,1,0,1,0,0
+24b0056@iitb.ac.in,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,1,0,0,1,0,0,0,0,1,0,0,1,0,0,1
+24b0045@iitb.ac.in,0,1,0,0,1,0,1,0,0,0,1,0,0,1,0,1,0,0,1,0,0,1,0,0,1,0,0,0,1,0
+24b0612@iitb.ac.in,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1
+24b0667@iitb.ac.in,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,1,0,0,1,0,0,0,0,1,0,1,0,0,0,1

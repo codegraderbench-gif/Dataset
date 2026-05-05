@@ -1,0 +1,24 @@
+In the IIT Bombay hostel allocation system, students are assigned hostels based on their roll number, course year, programme, gender, etc.. In this problem, you shall implement a set of (imaginary) rules. We will pretend that there are only five hostels, numbered from h1 to h5, two genders, male and female, programme (bachelor’s and master’s), and year. Go through the hostel allocation rules given below:
+
+Programme Details
+- Bachelor's courses are for 4 years.
+- Master's courses are for 3 years.
+
+Hostel Allocation Rules:
+1. If a candidate is female:
+●	For Bachelor's any year, she will be allocated to H1.
+●	For Master's any year, she will be allocated to H2.
+2. If a candidate is male::
+●	For Bachelor's 1st or 2nd year, he will be allocated to H3
+●	For Bachelor's 3rd or 4th year: he will be allocated to H4
+●	For Master's any year, he will be allocated to H5.
+
+Input Format:
+- A single line of input consisting of:
+●	Gender as a single letter (F or M)
+●	Programme (B or M) 
+●	Course year. If the input to programme was B, then assume that the input for course year will be between 1 and 4, both inclusive, else the input will be between 1 and 3, both inclusive.
+
+Output Format The allocated hostel. example: H1, H2, H3 etc.
+
+Assumptions on Input The input values will always be valid

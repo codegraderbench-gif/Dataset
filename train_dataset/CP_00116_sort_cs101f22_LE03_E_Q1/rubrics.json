@@ -1,0 +1,182 @@
+[
+    {
+        "id": 39,
+        "description": "string_compare implementation",
+        "is_ai_grading_available": false,
+        "title": "Criterion 1",
+        "program": 13,
+        "Ratings": [
+            {
+                "id": 45,
+                "description": "Fully Correct",
+                "marks": 3.0,
+                "title": "A",
+                "criteria": 39
+            },
+            {
+                "id": 46,
+                "description": "Almost Correct",
+                "marks": 2.0,
+                "title": "B",
+                "criteria": 39
+            },
+            {
+                "id": 75,
+                "description": "Code not there or totally wrong",
+                "marks": 0.0,
+                "title": "D",
+                "criteria": 39
+            },
+            {
+                "id": 74,
+                "description": "Tried something in somewhat right direction",
+                "marks": 1.0,
+                "title": "C",
+                "criteria": 39
+            }
+        ]
+    },
+    {
+        "id": 38,
+        "description": "Sort is implemented in function string_sort.",
+        "is_ai_grading_available": false,
+        "title": "Criterion 2",
+        "program": 13,
+        "Ratings": [
+            {
+                "id": 43,
+                "description": "If implemented in function",
+                "marks": 1.0,
+                "title": "A",
+                "criteria": 38
+            },
+            {
+                "id": 44,
+                "description": "If not implemented in function.",
+                "marks": 0.0,
+                "title": "B",
+                "criteria": 38
+            }
+        ]
+    },
+    {
+        "id": 36,
+        "description": "Sorting algorithm implemented is selection sort.",
+        "is_ai_grading_available": false,
+        "title": "Criterion 3",
+        "program": 13,
+        "Ratings": [
+            {
+                "id": 39,
+                "description": "Fully Correct",
+                "marks": 3.0,
+                "title": "A",
+                "criteria": 36
+            },
+            {
+                "id": 40,
+                "description": "Almost Correct",
+                "marks": 2.0,
+                "title": "B",
+                "criteria": 36
+            },
+            {
+                "id": 77,
+                "description": "Code not there or totally wrong",
+                "marks": 0.0,
+                "title": "D",
+                "criteria": 36
+            },
+            {
+                "id": 76,
+                "description": "Tried something in somewhat right direction. (eg different sorting algo)",
+                "marks": 1.0,
+                "title": "C",
+                "criteria": 36
+            }
+        ]
+    },
+    {
+        "id": 76,
+        "description": "Quality and number of comments",
+        "is_ai_grading_available": false,
+        "title": "Comments",
+        "program": 13,
+        "Ratings": [
+            {
+                "id": 155,
+                "description": "Well Commented",
+                "marks": 2.0,
+                "title": "A",
+                "criteria": 76
+            },
+            {
+                "id": 156,
+                "description": "Ok Commented",
+                "marks": 1.0,
+                "title": "B",
+                "criteria": 76
+            },
+            {
+                "id": 157,
+                "description": "Poor or No Comments",
+                "marks": 0.0,
+                "title": "C",
+                "criteria": 76
+            }
+        ]
+    },
+    {
+        "id": 77,
+        "description": "Quality of variable names",
+        "is_ai_grading_available": false,
+        "title": "Variable Names",
+        "program": 13,
+        "Ratings": [
+            {
+                "id": 158,
+                "description": "Good Variable Names",
+                "marks": 2.0,
+                "title": "A",
+                "criteria": 77
+            },
+            {
+                "id": 159,
+                "description": "Ok Variable Names",
+                "marks": 1.0,
+                "title": "B",
+                "criteria": 77
+            },
+            {
+                "id": 160,
+                "description": "Poor Naming of variables.",
+                "marks": 0.0,
+                "title": "C",
+                "criteria": 77
+            }
+        ]
+    },
+    {
+        "id": 78,
+        "description": "Eg Use of functions beyond what was instructed or any other nice quality",
+        "is_ai_grading_available": false,
+        "title": "Any Other Code Quality",
+        "program": 13,
+        "Ratings": [
+            {
+                "id": 161,
+                "description": "Some extra nice qualities",
+                "marks": 1.0,
+                "title": "A",
+                "criteria": 78
+            },
+            {
+                "id": 162,
+                "description": "Nothing Extra",
+                "marks": 0.0,
+                "title": "B",
+                "criteria": 78
+            }
+        ]
+    }
+]

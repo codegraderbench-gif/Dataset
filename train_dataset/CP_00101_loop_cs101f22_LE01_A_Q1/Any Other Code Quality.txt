@@ -1,0 +1,5 @@
+77b9068 The code provided is a C++ program that takes a, x, and n as inputs from the user and evaluates the Taylor expansion of f(x) = sin x about a up to n terms. The program also computes the relative absolute error between the value of the Taylor expansion (let us call it ea) w.r.t. the true value which is sin(a). The formula for this is |ea - sin (a)| / |sin(a)|. The program prints the value of the Taylor expansion as well as the relative absolute error.
+
+The code uses the pow function from the math library to compute the powers of x-a. This is an extra function that is not instructed in the problem statement. Therefore, option A is the most suitable choice for this criterion.
+
+Therefore, the correct answer is A. Some extra nice qualities.

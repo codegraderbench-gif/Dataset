@@ -1,0 +1,11 @@
+#include<simplecpp>
+main_program{
+	double  a;
+	double  b;
+	cin>>a>>b;
+
+	double Output;
+	Output=(pow(a,5) - 3*pow(a,4)*b + 4*pow(a,2)*pow(b,3) - 5*a*pow(b,4) + pow(b,5))/(a-b);
+
+	cout<<Output<<endl;
+	}

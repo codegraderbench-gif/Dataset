@@ -1,0 +1,1 @@
+Write a C++ program to take two inputs from the user, the year N, and d, the day of the week that January 1st falls on. Based on this, print all the dates on which Sunday falls on in that year. The year is said to be a leap year if it is divisible by four, except for end-of-century years where it should be divisible by 400.

@@ -1,0 +1,1 @@
+Write a C++ program to accept four numbers from the user and compute the addition of (a/b) with (c/d). The formula to compute the addition of two fractions is given below (a*d + b*c)/(c*d). Print the final value as output on the screen.

@@ -1,0 +1,24 @@
+Write a C++ program that performs the following operations:
+1. Input:
+   Accept an integer 'n' representing the size of an array.
+   Accept 'n' integer elements and store them in the array.
+   Accept another integer 'x'.
+
+2. Reverse Printing:
+   Print the array elements in reverse order separated by spaces
+
+3. Sum Calculation:
+   Calculate and display the sum of all elements greater than 'x'
+
+### Input Format
+n
+A1 A2 A3 ... An
+x
+
+### Output Format
+First line: elements of the array in reverse order
+Second line: sum of all elements greater than 'x'
+
+### Constraints
+'1 ≤ n ≤ 1000'
+'-10^6 ≤ A[i], x ≤ 10^6'

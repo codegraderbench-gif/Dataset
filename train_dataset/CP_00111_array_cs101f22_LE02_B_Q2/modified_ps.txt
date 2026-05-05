@@ -1,0 +1,1 @@
+Write a C++ program to determine the majority element of a 1D integer array. The program should take user input n, the size of the array, followed by the array entries as inputs. The program should then display the majority element and how many times it occurs in the array. You may assume that the array contains only non-negative numbers and only one majority element.

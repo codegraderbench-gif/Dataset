@@ -1,0 +1,283 @@
+[
+    {
+        "id": 40,
+        "description": "Overall program correctness",
+        "is_ai_grading_available": false,
+        "title": "Criterion 1",
+        "program": 5,
+        "Ratings": [
+            {
+                "id": 48,
+                "description": "Problems are present in the code(eg: printing unnecessary strings, missing semicolons & braces, wrong/missing declarations, wrong header files)",
+                "marks": 0.0,
+                "title": "B",
+                "criteria": 40
+            },
+            {
+                "id": 47,
+                "description": "\"Common requirements  of a Program are correct - i.e.\n \n- header (includes, using namespace, etc)\n- main syntax\n- variables declaration\n- overall syntax\"",
+                "marks": 1.0,
+                "title": "A",
+                "criteria": 40
+            }
+        ]
+    },
+    {
+        "id": 539,
+        "description": "Reading Input",
+        "is_ai_grading_available": false,
+        "title": "Criterion 2",
+        "program": 5,
+        "Ratings": [
+            {
+                "id": 1037,
+                "description": "Fails To Read Input",
+                "marks": 0.0,
+                "title": "B",
+                "criteria": 539
+            },
+            {
+                "id": 1036,
+                "description": "Correctly Reads Inputs",
+                "marks": 1.0,
+                "title": "A",
+                "criteria": 539
+            }
+        ]
+    },
+    {
+        "id": 540,
+        "description": "Placeholder for extra marks to be given for any reason",
+        "is_ai_grading_available": false,
+        "title": "Criterion 3",
+        "program": 5,
+        "Ratings": [
+            {
+                "id": 1039,
+                "description": "No reason for extra marks",
+                "marks": 0.0,
+                "title": "B",
+                "criteria": 540
+            },
+            {
+                "id": 1038,
+                "description": "Modularity, Extra Functions Defined, some corrective marks for failed testcases",
+                "marks": 1.0,
+                "title": "A",
+                "criteria": 540
+            }
+        ]
+    },
+    {
+        "id": 541,
+        "description": "Quality and number of Comments",
+        "is_ai_grading_available": false,
+        "title": "Criterion 4",
+        "program": 5,
+        "Ratings": [
+            {
+                "id": 1042,
+                "description": "Poor Comments and Formatting",
+                "marks": 0.0,
+                "title": "C",
+                "criteria": 541
+            },
+            {
+                "id": 1041,
+                "description": "Ok Commented or Ok Formatted",
+                "marks": 1.0,
+                "title": "B",
+                "criteria": 541
+            },
+            {
+                "id": 1040,
+                "description": "Well Commented and Formatted",
+                "marks": 2.0,
+                "title": "A",
+                "criteria": 541
+            }
+        ]
+    },
+    {
+        "id": 542,
+        "description": "Quality of variable names",
+        "is_ai_grading_available": false,
+        "title": "Criterion 5",
+        "program": 5,
+        "Ratings": [
+            {
+                "id": 1045,
+                "description": "Poor Variable Names",
+                "marks": 0.0,
+                "title": "C",
+                "criteria": 542
+            },
+            {
+                "id": 1044,
+                "description": "Ok Variable Names",
+                "marks": 1.0,
+                "title": "B",
+                "criteria": 542
+            },
+            {
+                "id": 1043,
+                "description": "Good variable names",
+                "marks": 2.0,
+                "title": "A",
+                "criteria": 542
+            }
+        ]
+    },
+    {
+        "id": 543,
+        "description": "Placeholder for penalty to be given for any reason",
+        "is_ai_grading_available": false,
+        "title": "Criterion 6",
+        "program": 5,
+        "Ratings": [
+            {
+                "id": 1047,
+                "description": "no penalty",
+                "marks": 0.0,
+                "title": "B",
+                "criteria": 543
+            },
+            {
+                "id": 1046,
+                "description": "Maximum penalty",
+                "marks": -1.0,
+                "title": "A",
+                "criteria": 543
+            }
+        ]
+    },
+    {
+        "id": 544,
+        "description": "Correctness of finding element with minimum value initially",
+        "is_ai_grading_available": false,
+        "title": "Criterion 7",
+        "program": 5,
+        "Ratings": [
+            {
+                "id": 1049,
+                "description": "Minimum value calculated is wrong",
+                "marks": 0.0,
+                "title": "B",
+                "criteria": 544
+            },
+            {
+                "id": 1048,
+                "description": "Correctly calculated",
+                "marks": 1.0,
+                "title": "A",
+                "criteria": 544
+            }
+        ]
+    },
+    {
+        "id": 545,
+        "description": "Correctness of finding index of initial minimum value",
+        "is_ai_grading_available": false,
+        "title": "Criterion 8",
+        "program": 5,
+        "Ratings": [
+            {
+                "id": 1051,
+                "description": "Index calculated is wrong",
+                "marks": 0.0,
+                "title": "B",
+                "criteria": 545
+            },
+            {
+                "id": 1050,
+                "description": "Correct index is calculated",
+                "marks": 1.0,
+                "title": "A",
+                "criteria": 545
+            }
+        ]
+    },
+    {
+        "id": 546,
+        "description": "Correctness of swapping minimum value and first element of array",
+        "is_ai_grading_available": false,
+        "title": "Criterion 9",
+        "program": 5,
+        "Ratings": [
+            {
+                "id": 1053,
+                "description": "Wrong swapping",
+                "marks": 0.0,
+                "title": "B",
+                "criteria": 546
+            },
+            {
+                "id": 1052,
+                "description": "Swapping is correct",
+                "marks": 1.0,
+                "title": "A",
+                "criteria": 546
+            }
+        ]
+    },
+    {
+        "id": 547,
+        "description": "Correctness of loop for iteratively swapping elements of sub-array with the minimum elements",
+        "is_ai_grading_available": false,
+        "title": "Criterion 10",
+        "program": 5,
+        "Ratings": [
+            {
+                "id": 1056,
+                "description": "No loop or Totally wrong loop for traversing through the array",
+                "marks": 0.0,
+                "title": "C",
+                "criteria": 547
+            },
+            {
+                "id": 1055,
+                "description": "Partially correct loop for traversing through the array to swap all the minimum elements with the first index",
+                "marks": 1.0,
+                "title": "B",
+                "criteria": 547
+            },
+            {
+                "id": 1054,
+                "description": "The loop traverses through the array correctly swapping all the minimum elements with the first index",
+                "marks": 2.0,
+                "title": "A",
+                "criteria": 547
+            }
+        ]
+    },
+    {
+        "id": 548,
+        "description": "Correctness of loop for iteratively finding minimum elements of sub-array",
+        "is_ai_grading_available": false,
+        "title": "Criterion 11",
+        "program": 5,
+        "Ratings": [
+            {
+                "id": 1059,
+                "description": "No loop or Totally wrong loop for traversing through the array",
+                "marks": 0.0,
+                "title": "C",
+                "criteria": 548
+            },
+            {
+                "id": 1058,
+                "description": "Partially correct loop for traversing through the array to find the minimum elements",
+                "marks": 1.0,
+                "title": "B",
+                "criteria": 548
+            },
+            {
+                "id": 1057,
+                "description": "The loop traverses through the array correctly finding all the minimum elements correctly",
+                "marks": 2.0,
+                "title": "A",
+                "criteria": 548
+            }
+        ]
+    }
+]

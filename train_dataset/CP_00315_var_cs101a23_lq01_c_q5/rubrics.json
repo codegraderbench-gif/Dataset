@@ -1,0 +1,168 @@
+[
+    {
+        "id": 145,
+        "description": "Implementation of binary search, gradient descent or any appropriate iterative method.",
+        "is_ai_grading_available": false,
+        "title": "Implementation",
+        "program": 34,
+        "Ratings": [
+            {
+                "id": 323,
+                "description": "Slight mistake in update of binary search / iterative method",
+                "marks": 1.0,
+                "title": "B",
+                "criteria": 145
+            },
+            {
+                "id": 324,
+                "description": "Used linear search or completely incorrect search",
+                "marks": 0.0,
+                "title": "C",
+                "criteria": 145
+            },
+            {
+                "id": 318,
+                "description": "Correctly using binary search correct query / Correct iterative update",
+                "marks": 2.0,
+                "title": "A",
+                "criteria": 145
+            }
+        ]
+    },
+    {
+        "id": 123,
+        "description": "E.g. Use of functions beyond what was instructed or any other code quality",
+        "is_ai_grading_available": false,
+        "title": "Any other Code quality",
+        "program": 34,
+        "Ratings": [
+            {
+                "id": 257,
+                "description": "Modularity, Extra Functions Defined",
+                "marks": 1.0,
+                "title": "A",
+                "criteria": 123
+            },
+            {
+                "id": 258,
+                "description": "No extra things",
+                "marks": 0.0,
+                "title": "B",
+                "criteria": 123
+            }
+        ]
+    },
+    {
+        "id": 124,
+        "description": "Quality and number of Comments",
+        "is_ai_grading_available": false,
+        "title": "Comments",
+        "program": 34,
+        "Ratings": [
+            {
+                "id": 259,
+                "description": "Well Commented and Formatted",
+                "marks": 2.0,
+                "title": "A",
+                "criteria": 124
+            },
+            {
+                "id": 260,
+                "description": "Ok Commented or Ok Formatted",
+                "marks": 1.0,
+                "title": "B",
+                "criteria": 124
+            },
+            {
+                "id": 261,
+                "description": "Poor Comments and Formatting",
+                "marks": 0.0,
+                "title": "C",
+                "criteria": 124
+            }
+        ]
+    },
+    {
+        "id": 125,
+        "description": "Quality of Variable Names",
+        "is_ai_grading_available": false,
+        "title": "Variable names",
+        "program": 34,
+        "Ratings": [
+            {
+                "id": 264,
+                "description": "Poor Variable Names",
+                "marks": 0.0,
+                "title": "C",
+                "criteria": 125
+            },
+            {
+                "id": 262,
+                "description": "Good variable names",
+                "marks": 2.0,
+                "title": "A",
+                "criteria": 125
+            },
+            {
+                "id": 263,
+                "description": "Ok Variable Name",
+                "marks": 1.0,
+                "title": "B",
+                "criteria": 125
+            }
+        ]
+    },
+    {
+        "id": 126,
+        "description": "Termination of loops",
+        "is_ai_grading_available": false,
+        "title": "Criterion 4",
+        "program": 34,
+        "Ratings": [
+            {
+                "id": 265,
+                "description": "Appropriately terminating any loop used",
+                "marks": 1.0,
+                "title": "A",
+                "criteria": 126
+            },
+            {
+                "id": 266,
+                "description": "Loop goes in an infinite loop or wrong termination condition",
+                "marks": 0.0,
+                "title": "B",
+                "criteria": 126
+            }
+        ]
+    },
+    {
+        "id": 128,
+        "description": "Output correctness",
+        "is_ai_grading_available": false,
+        "title": "Criterion 6",
+        "program": 34,
+        "Ratings": [
+            {
+                "id": 270,
+                "description": "Correct answer along with appropriate output format",
+                "marks": 2.0,
+                "title": "A",
+                "criteria": 128
+            },
+            {
+                "id": 271,
+                "description": "Correct answer with different method OR wrong output format",
+                "marks": 1.0,
+                "title": "B",
+                "criteria": 128
+            },
+            {
+                "id": 272,
+                "description": "Completely incorrect output",
+                "marks": 0.0,
+                "title": "C",
+                "criteria": 128
+            }
+        ]
+    }
+]

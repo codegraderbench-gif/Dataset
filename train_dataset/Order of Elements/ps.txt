@@ -1,0 +1,55 @@
+You are given a sequence of integers. Your task is to analyze the order of the elements in the sequence, print the sequence in reverse order, and determine the category of the sequence based on how the elements are arranged.
+
+
+
+Categories
+
+After reading the sequence, determine which of the following categories it belongs to:
+
+A - Ascending Order  
+   All elements are in strictly increasing order.
+
+D - Descending Order  
+   All elements are in strictly decreasing order.
+
+B - Constant Order  
+   All elements are equal.
+
+N - None  
+   The sequence does not belong to any of the above categories.
+
+
+
+Your Task
+
+1. Read an integer n representing the number of elements.
+2. Read n integers into an array or vector.
+3. Print the elements in reverse order.
+4. Traverse the array to determine its category:
+   - If every next element is greater than the previous, it is Ascending (A).
+   - If every next element is smaller than the previous, it is Descending (D).
+   - If all elements are equal, it is Constant (B).
+   - Otherwise, it is None (N).
+5. Print the corresponding category character after printing the reversed array.
+
+
+
+Input Format
+
+- An integer n.
+- n integers representing the elements of the array.
+
+
+
+Output Format
+
+- First, print the array in reverse order with spaces.
+- Then print a single character on a new line representing the category:
+  A, D, B, or N.
+
+
+Assumptions on Input
+
+- 1 <= n <= 10^5
+- Elements are integers.
+

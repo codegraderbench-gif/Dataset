@@ -1,0 +1,219 @@
+[
+    {
+        "id": 95,
+        "description": "Quality of variable names",
+        "is_ai_grading_available": false,
+        "title": "Variable Names",
+        "program": 17,
+        "Ratings": [
+            {
+                "id": 201,
+                "description": "Good Variable Names",
+                "marks": 2.0,
+                "title": "A",
+                "criteria": 95
+            },
+            {
+                "id": 202,
+                "description": "Ok Variable Names",
+                "marks": 1.0,
+                "title": "B",
+                "criteria": 95
+            },
+            {
+                "id": 203,
+                "description": "Poor Naming of Variables",
+                "marks": 0.0,
+                "title": "C",
+                "criteria": 95
+            }
+        ]
+    },
+    {
+        "id": 96,
+        "description": "Quality and number of comments",
+        "is_ai_grading_available": false,
+        "title": "Comments",
+        "program": 17,
+        "Ratings": [
+            {
+                "id": 204,
+                "description": "Well Commented",
+                "marks": 2.0,
+                "title": "A",
+                "criteria": 96
+            },
+            {
+                "id": 205,
+                "description": "Ok Commented",
+                "marks": 1.0,
+                "title": "B",
+                "criteria": 96
+            },
+            {
+                "id": 206,
+                "description": "Poor or No Comments",
+                "marks": 0.0,
+                "title": "C",
+                "criteria": 96
+            }
+        ]
+    },
+    {
+        "id": 97,
+        "description": "Eg Use of functions beyond what was instructed or any other nice quality",
+        "is_ai_grading_available": false,
+        "title": "Any Other Code Quality",
+        "program": 17,
+        "Ratings": [
+            {
+                "id": 207,
+                "description": "Some extra nice qualities",
+                "marks": 1.0,
+                "title": "A",
+                "criteria": 97
+            },
+            {
+                "id": 208,
+                "description": "Nothing Extra",
+                "marks": 0.0,
+                "title": "B",
+                "criteria": 97
+            }
+        ]
+    },
+    {
+        "id": 3,
+        "description": "Nth derivative computed correctly",
+        "is_ai_grading_available": false,
+        "title": "Criterion 4",
+        "program": 17,
+        "Ratings": [
+            {
+                "id": 57,
+                "description": "Tried something in somewhat right direction.",
+                "marks": 1.0,
+                "title": "C",
+                "criteria": 3
+            },
+            {
+                "id": 58,
+                "description": "Totally wrong",
+                "marks": 0.0,
+                "title": "D",
+                "criteria": 3
+            },
+            {
+                "id": 8,
+                "description": "Almost correct",
+                "marks": 2.0,
+                "title": "B",
+                "criteria": 3
+            },
+            {
+                "id": 7,
+                "description": "Fully correct",
+                "marks": 3.0,
+                "title": "A",
+                "criteria": 3
+            }
+        ]
+    },
+    {
+        "id": 7,
+        "description": "(x^n)/n! term calculated correctly",
+        "is_ai_grading_available": false,
+        "title": "Criterion 3",
+        "program": 17,
+        "Ratings": [
+            {
+                "id": 21,
+                "description": "fully correct",
+                "marks": 3.0,
+                "title": "A",
+                "criteria": 7
+            },
+            {
+                "id": 22,
+                "description": "Almost correct",
+                "marks": 2.0,
+                "title": "B",
+                "criteria": 7
+            },
+            {
+                "id": 59,
+                "description": "Tried something in somewhat right direction.",
+                "marks": 1.0,
+                "title": "C",
+                "criteria": 7
+            },
+            {
+                "id": 60,
+                "description": "Totally wrong",
+                "marks": 0.0,
+                "title": "D",
+                "criteria": 7
+            }
+        ]
+    },
+    {
+        "id": 8,
+        "description": "Series sum calculated correctly",
+        "is_ai_grading_available": false,
+        "title": "Criterion 2",
+        "program": 17,
+        "Ratings": [
+            {
+                "id": 23,
+                "description": "Fully correct",
+                "marks": 3.0,
+                "title": "A",
+                "criteria": 8
+            },
+            {
+                "id": 24,
+                "description": "almost correct",
+                "marks": 2.0,
+                "title": "B",
+                "criteria": 8
+            },
+            {
+                "id": 62,
+                "description": "Totally wrong",
+                "marks": 0.0,
+                "title": "D",
+                "criteria": 8
+            },
+            {
+                "id": 61,
+                "description": "Tried something in somewhat right direction.",
+                "marks": 1.0,
+                "title": "C",
+                "criteria": 8
+            }
+        ]
+    },
+    {
+        "id": 9,
+        "description": "Is relative absolute error calculated ?",
+        "is_ai_grading_available": false,
+        "title": "Criterion 1",
+        "program": 17,
+        "Ratings": [
+            {
+                "id": 25,
+                "description": "If correctly calculated",
+                "marks": 1.0,
+                "title": "A",
+                "criteria": 9
+            },
+            {
+                "id": 26,
+                "description": "If wrong",
+                "marks": 0.0,
+                "title": "B",
+                "criteria": 9
+            }
+        ]
+    }
+]

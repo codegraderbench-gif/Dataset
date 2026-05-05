@@ -1,0 +1,267 @@
+[
+    {
+        "id": 529,
+        "description": "Overall program correctness",
+        "is_ai_grading_available": false,
+        "title": "Criterion 1",
+        "program": 15,
+        "Ratings": [
+            {
+                "id": 1012,
+                "description": "Problems are present in the code(eg: printing unnecessary strings, missing semicolons & braces, wrong/missing declarations, wrong header files)",
+                "marks": 0.0,
+                "title": "B",
+                "criteria": 529
+            },
+            {
+                "id": 1011,
+                "description": "\"Common requirements  of a Program are correct - i.e.\n \n- header (includes, using namespace, etc)\n- main syntax\n- variables declaration\n- overall syntax\"",
+                "marks": 1.0,
+                "title": "A",
+                "criteria": 529
+            }
+        ]
+    },
+    {
+        "id": 530,
+        "description": "Reading & storing Input",
+        "is_ai_grading_available": false,
+        "title": "Criterion 2",
+        "program": 15,
+        "Ratings": [
+            {
+                "id": 1015,
+                "description": "Fails To Read Input strings correctly",
+                "marks": 0.0,
+                "title": "C",
+                "criteria": 530
+            },
+            {
+                "id": 1014,
+                "description": "Doesn't store input correctly in a 2D array but reading input is correct",
+                "marks": 1.0,
+                "title": "B",
+                "criteria": 530
+            },
+            {
+                "id": 1013,
+                "description": "Correctly Stores inputs in an appropriate 2D array accounting for max length of 11 for a string & Reads Inputs",
+                "marks": 2.0,
+                "title": "A",
+                "criteria": 530
+            }
+        ]
+    },
+    {
+        "id": 531,
+        "description": "Placeholder for extra marks to be given for any reason",
+        "is_ai_grading_available": false,
+        "title": "Criterion 3",
+        "program": 15,
+        "Ratings": [
+            {
+                "id": 1017,
+                "description": "No reason for extra marks",
+                "marks": 0.0,
+                "title": "B",
+                "criteria": 531
+            },
+            {
+                "id": 1016,
+                "description": "Implemented merge sort recursively, Modularity, Extra Functions Defined, some corrective marks for failed testcases",
+                "marks": 2.0,
+                "title": "A",
+                "criteria": 531
+            }
+        ]
+    },
+    {
+        "id": 532,
+        "description": "Quality and number of Comments",
+        "is_ai_grading_available": false,
+        "title": "Criterion 4",
+        "program": 15,
+        "Ratings": [
+            {
+                "id": 1020,
+                "description": "Poor Comments and Formatting",
+                "marks": 0.0,
+                "title": "C",
+                "criteria": 532
+            },
+            {
+                "id": 1019,
+                "description": "Ok Commented or Ok Formatted",
+                "marks": 1.0,
+                "title": "B",
+                "criteria": 532
+            },
+            {
+                "id": 1018,
+                "description": "Well Commented and Formatted",
+                "marks": 2.0,
+                "title": "A",
+                "criteria": 532
+            }
+        ]
+    },
+    {
+        "id": 533,
+        "description": "Quality of variable names",
+        "is_ai_grading_available": false,
+        "title": "Criterion 5",
+        "program": 15,
+        "Ratings": [
+            {
+                "id": 1023,
+                "description": "Poor Variable Names",
+                "marks": 0.0,
+                "title": "C",
+                "criteria": 533
+            },
+            {
+                "id": 1022,
+                "description": "Ok Variable Names",
+                "marks": 1.0,
+                "title": "B",
+                "criteria": 533
+            },
+            {
+                "id": 1021,
+                "description": "Good variable names",
+                "marks": 2.0,
+                "title": "A",
+                "criteria": 533
+            }
+        ]
+    },
+    {
+        "id": 534,
+        "description": "Placeholder for penalty to be given for any reason",
+        "is_ai_grading_available": false,
+        "title": "Criterion 6",
+        "program": 15,
+        "Ratings": [
+            {
+                "id": 1025,
+                "description": "no penalty",
+                "marks": 0.0,
+                "title": "B",
+                "criteria": 534
+            },
+            {
+                "id": 1024,
+                "description": "Maximum penalty",
+                "marks": -1.0,
+                "title": "A",
+                "criteria": 534
+            }
+        ]
+    },
+    {
+        "id": 535,
+        "description": "Is string_compare implemented correctly",
+        "is_ai_grading_available": false,
+        "title": "Criterion 7",
+        "program": 15,
+        "Ratings": [
+            {
+                "id": 1028,
+                "description": "None of -1, +1 and 0 are correctly returned for their respective comparisons or if the code used strcmp function",
+                "marks": 0.0,
+                "title": "C",
+                "criteria": 535
+            },
+            {
+                "id": 1027,
+                "description": "Atleast one of -1, +1 and 0 are correctly returned for their respective comparisons but not all three",
+                "marks": 1.0,
+                "title": "B",
+                "criteria": 535
+            },
+            {
+                "id": 1026,
+                "description": "-1, +1 and 0 are correctly returned for their respective comparisons",
+                "marks": 2.0,
+                "title": "A",
+                "criteria": 535
+            }
+        ]
+    },
+    {
+        "id": 536,
+        "description": "Comparison operation is done in separate function?",
+        "is_ai_grading_available": false,
+        "title": "Criterion 8",
+        "program": 15,
+        "Ratings": [
+            {
+                "id": 1030,
+                "description": "Not implemented at all or implemented separately in either sorting function or main function",
+                "marks": 0.0,
+                "title": "B",
+                "criteria": 536
+            },
+            {
+                "id": 1029,
+                "description": "Implemented in a separate function",
+                "marks": 1.0,
+                "title": "A",
+                "criteria": 536
+            }
+        ]
+    },
+    {
+        "id": 537,
+        "description": "Sorting implementation is done in separate function?",
+        "is_ai_grading_available": false,
+        "title": "Criterion 9",
+        "program": 15,
+        "Ratings": [
+            {
+                "id": 1032,
+                "description": "Not implemented at all or implemented in main function",
+                "marks": 0.0,
+                "title": "B",
+                "criteria": 537
+            },
+            {
+                "id": 1031,
+                "description": "Implemented in a separate function",
+                "marks": 1.0,
+                "title": "A",
+                "criteria": 537
+            }
+        ]
+    },
+    {
+        "id": 538,
+        "description": "Merge sort algorithm",
+        "is_ai_grading_available": false,
+        "title": "Criterion 10",
+        "program": 15,
+        "Ratings": [
+            {
+                "id": 1035,
+                "description": "Different sorting algorithm is used or no sorting algorithm is used",
+                "marks": 0.0,
+                "title": "C",
+                "criteria": 538
+            },
+            {
+                "id": 1034,
+                "description": "Almost correct with error in one or two of division of arrays and sub-arrays, sorting and then merging the sub-arrays in merge sort",
+                "marks": 2.0,
+                "title": "B",
+                "criteria": 538
+            },
+            {
+                "id": 1033,
+                "description": "Fully correct algorithm with correct division of arrays and sub-arrays, sorting and then merging the sub-arrays in merge sort",
+                "marks": 3.0,
+                "title": "A",
+                "criteria": 538
+            }
+        ]
+    }
+]

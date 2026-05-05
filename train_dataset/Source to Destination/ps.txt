@@ -1,0 +1,39 @@
+You are given a game consisting of n positions arranged in a line from index 0 to n-1. From each position i, you are given a number jumps[i] which represents how far you are allowed to jump forward from that position.
+
+Your task is to compute how many valid ways exist to reach the last position starting from position 0, following the rules below.
+
+Rules
+
+1. You start from position 0.
+2. From position i, you may move to any position j such that:
+   j > i and j - i <= jumps[i].
+3. You may only move forward.
+4. A path is considered valid if you can reach the last position (n-1) using the allowed jumps.
+
+The program uses a recursive function to count all such valid paths.
+
+
+
+Input Format
+
+- An integer n representing the number of positions.
+- n integers representing the array jumps, where jumps[i] indicates the maximum jump length from position i.
+
+
+
+Output Format
+
+- Print the total number of valid ways to reach the last position starting from index 0.
+
+
+
+Constraints
+
+- 1 <= n <= 1000  
+- 0 <= jumps[i] <= n  
+
+
+
+Explanation
+
+The recursive function works backward and checks whether a position can reach the end based on the jump limits. If a position can reach the target, it contributes to the total count of paths.

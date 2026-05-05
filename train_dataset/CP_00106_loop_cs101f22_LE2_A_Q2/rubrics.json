@@ -1,0 +1,177 @@
+[
+    {
+        "id": 79,
+        "description": "",
+        "is_ai_grading_available": false,
+        "title": "Comments",
+        "program": 3,
+        "Ratings": [
+            {
+                "id": 163,
+                "description": "Well Commented",
+                "marks": 2.0,
+                "title": "A",
+                "criteria": 79
+            },
+            {
+                "id": 164,
+                "description": "Ok Commented",
+                "marks": 1.0,
+                "title": "B",
+                "criteria": 79
+            },
+            {
+                "id": 165,
+                "description": "Poor or No Comments",
+                "marks": 0.0,
+                "title": "C",
+                "criteria": 79
+            }
+        ]
+    },
+    {
+        "id": 80,
+        "description": "",
+        "is_ai_grading_available": false,
+        "title": "Variable Names",
+        "program": 3,
+        "Ratings": [
+            {
+                "id": 166,
+                "description": "Good Variable Names",
+                "marks": 2.0,
+                "title": "A",
+                "criteria": 80
+            },
+            {
+                "id": 167,
+                "description": "Ok Variable Names",
+                "marks": 1.0,
+                "title": "B",
+                "criteria": 80
+            },
+            {
+                "id": 168,
+                "description": "Poor variable names",
+                "marks": 0.0,
+                "title": "C",
+                "criteria": 80
+            }
+        ]
+    },
+    {
+        "id": 81,
+        "description": "Eg Use of functions beyond what was instructed or any other nice quality",
+        "is_ai_grading_available": false,
+        "title": "Any other code quality",
+        "program": 3,
+        "Ratings": [
+            {
+                "id": 169,
+                "description": "Some extra nice qualities",
+                "marks": 1.0,
+                "title": "A",
+                "criteria": 81
+            },
+            {
+                "id": 170,
+                "description": "Nothing extra.",
+                "marks": 0.0,
+                "title": "B",
+                "criteria": 81
+            }
+        ]
+    },
+    {
+        "id": 45,
+        "description": "Output the non-marked numbers as prime",
+        "is_ai_grading_available": false,
+        "title": "criterion 4",
+        "program": 3,
+        "Ratings": [
+            {
+                "id": 86,
+                "description": "correctly printed",
+                "marks": 1.0,
+                "title": "A",
+                "criteria": 45
+            },
+            {
+                "id": 87,
+                "description": "not printed",
+                "marks": 0.0,
+                "title": "B",
+                "criteria": 45
+            }
+        ]
+    },
+    {
+        "id": 50,
+        "description": "Advance p to the non-marked number.",
+        "is_ai_grading_available": false,
+        "title": "criterion 3",
+        "program": 3,
+        "Ratings": [
+            {
+                "id": 93,
+                "description": "not correctly advanced",
+                "marks": 0.0,
+                "title": "B",
+                "criteria": 50
+            },
+            {
+                "id": 92,
+                "description": "correctly advanced p",
+                "marks": 1.0,
+                "title": "A",
+                "criteria": 50
+            }
+        ]
+    },
+    {
+        "id": 52,
+        "description": "Multiples of p marked in array as non-prime",
+        "is_ai_grading_available": false,
+        "title": "criterion 2",
+        "program": 3,
+        "Ratings": [
+            {
+                "id": 94,
+                "description": "correctly marked",
+                "marks": 1.0,
+                "title": "A",
+                "criteria": 52
+            },
+            {
+                "id": 95,
+                "description": "not correctly marked",
+                "marks": 0.0,
+                "title": "B",
+                "criteria": 52
+            }
+        ]
+    },
+    {
+        "id": 53,
+        "description": "Creation of array of consecutive integers",
+        "is_ai_grading_available": false,
+        "title": "criterion 1",
+        "program": 3,
+        "Ratings": [
+            {
+                "id": 96,
+                "description": "Correctly Done",
+                "marks": 1.0,
+                "title": "A",
+                "criteria": 53
+            },
+            {
+                "id": 97,
+                "description": "Not done",
+                "marks": 0.0,
+                "title": "B",
+                "criteria": 53
+            }
+        ]
+    }
+]

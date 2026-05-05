@@ -1,0 +1,40 @@
+Write a C++ program which takes a positive integer n as input from the user, and creates and then prints a number m whose digits are in reverse order as compared to n. For example, if n = 1334, then m = 4331. If the number ends in one or more zeroes, then those zeroes should be ignored while printing the reverse. 
+
+Note: Please do not use arrays. If you use it, then no marks will be given
+
+Input Format
+integer n
+
+
+Output Format
+Value of integer m
+
+
+Constraints
+n > 0
+
+
+Sample input
+
+4567
+
+
+
+Sample output
+
+7654
+
+
+
+Marking Scheme
+One point per evaluation test case
+
+
+Note:
+
+Do not write any C++ statements for printing general messages. For example, the following should NOT be present in your program:
+cout << "Enter a number:",
+cout << "The computed answer is", etc.
+cout should be used to print only the computed final output. In addition, do not print unnecessary spaces unless specified in the program
+
+The solution file name should be an B_Q2.cpp

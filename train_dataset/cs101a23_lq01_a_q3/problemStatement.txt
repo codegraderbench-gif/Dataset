@@ -1,0 +1,53 @@
+Given an equation f(x) = x3 - 6x2 + 11x - 6, your task is to find the root of the equation that lies between x1 and x2 using the bisection method. Write an iterative program that returns the root of the equation. Your answer should be precise up to 3 decimal places.
+
+
+
+Input Format:
+
+The first line contains two high-precision floating-point values of type double representing x1 and x2 respectively.
+
+
+
+Output Format:
+
+The root of the equation of type double, correct up to 3 decimal places.
+
+
+
+Constraints
+
+-100 <= x1, x2 <= 100
+There exists at least one root of f(x) between x1 and x2.
+x1 < x2
+
+
+Sample input:
+
+0 1.5
+
+Sample output:
+
+1.000
+
+Sample input:
+
+1.5 2.5
+
+Sample output:
+
+2.000
+
+
+
+Note: 
+
+Do not write any C++ statements for printing general messages. For example, the following should NOT be present in your program:
+cout << "Enter a number:", 
+cout << "The computed answer is", etc. 
+In addition, do not print unnecessary spaces unless specified in the program. 
+
+You just have to print the root of the equation correct up to 3 decimal places
+In order to force cout to always print 3 digits after the decimal point, do the following before printing the output with cout
+	cout << fixed; // uses fixed floating point representation
+
+	cout.precision(3); // print three digits after the decimal point

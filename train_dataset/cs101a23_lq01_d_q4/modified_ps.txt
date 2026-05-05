@@ -1,0 +1,22 @@
+ Write a program that directly implements the fmod function for the modulo operation on two real positive numbers, where fmod (x,y) = x t * y where t is the truncated (i.e., rounded towards zero) result of x/y. Compute the answer using only repeated subtraction.
+
+The program should have a function named my_fmod that takes two arguments x and y. The answer should be returned back to the main function and should be printed in the main function.
+
+Input Format
+
+The input is two positive real numbers x and y separated by a space.
+
+Output Format
+
+Single line containing the fmod of x and y. Print 3 digits after the decimal point.
+
+In order to force cout to always print 3 digits after the decimal point, do the following before printing the output with cout:
+
+cout << fixed;
+
+cout.precision(3); // print three digits after the decimal point
+
+Note: Do not write any c++ statements for printing general messages. For example, the following should NOT be present in your program:
+cout << "Enter a number:",
+cout << "The computed answer is", etc.
+cout should be used to print only the computed final output. In addition, do not print unnecessary spaces unless specified in the program.

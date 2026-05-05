@@ -1,0 +1,27 @@
+In the 100-meter Olympic finals, a runner's performance is measured by their finish time in seconds. Over the years, multiple gold medalists have recorded their times. A performance is considered a record-breaking run if its finish time is strictly less than all previous recorded times.
+
+You are given the times recorded by the gold medalists in chronological order. Your task is to determine how many record-breaking runs occurred. The first recorded time is always considered a record-breaking run.
+
+Input Format
+
+The first line contains an integer n, the number of recorded times.
+
+The second line contains n real numbers (floating-point values) separated by spaces, representing the times recorded by the gold medalists in chronological order.
+
+Output Format
+
+Output a single integer representing the total number of record-breaking runs.
+
+Assumptions on Input
+
+1. 1 <= n <= 100000  
+2. Each recorded time is a positive real number between 9.0 and 15.0.  
+3. Times are given in chronological order.  
+4. The first time is always counted as a record-breaking run.
+
+Note:
+
+- Do not print any extra messages or prompts.
+- Use cout only to print the final output.
+- Do not hard-code results.
+- The solution must use proper logic to determine record-breaking runs.

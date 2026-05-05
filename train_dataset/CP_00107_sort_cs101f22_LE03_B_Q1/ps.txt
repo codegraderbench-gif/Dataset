@@ -1,0 +1,16 @@
+Title - Sorting strings using insertion sort
+
+Problem Description: 
+Write a C++ program to collect a positive integer n from the user, and then collect n character strings from the user (containing only lower case alphabets and no other characters, not even spaces). The strings need not be of equal length but the maximum length of any string should be 11. The strings should be stored in an appropriate 2D array. Your program should then include the following:A function string_compare which takes two strings as input and returns 1 if the first string appears before the second string in augmented alphabetical order, -1 if the second string appears before the first in augmented alphabetical order, and 0 if the two strings are equal to each other. A function string_sort which sorts the character strings using the insertion-sort algorithm taught in class. Your program should then print out the strings sorted in reverse alphabetical order, starting from the last to the first. Your program should also print the number of string_compare operations (i.e. how many times the string_compare routine was called) and the number of string swaps performed. 
+
+Input Format - integer n, and a set of n character strings
+Output Format - Print out the strings in the suggested order, one string on a new line
+
+Constraints
+n is a positive integer, n < 15
+The maximum length of any of the strings should be 11, excluding the NULL character.
+The character strings should contain only lower case alphabets
+
+Sample input and output
+Input: 4 efs abc zbdf word
+Output (on console): zbdf word efs abc 4 2 

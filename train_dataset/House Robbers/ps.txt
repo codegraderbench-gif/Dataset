@@ -1,0 +1,51 @@
+Title: House Robbers
+
+Problem Description
+
+A robber is planning to rob houses along a street. Each house has a certain amount of money. However, the robber cannot rob two adjacent houses because doing so will trigger the alarm system.
+
+Your task is to determine the maximum amount of money the robber can steal without robbing two adjacent houses.
+
+You must solve this problem using recursion and/or memoization.
+
+
+
+Your Task
+
+1. Read an integer n representing the number of houses.
+2. Read n integers into an array A[], where A[i] represents the money in the i-th house.
+3. Implement a recursive function to decide at each house whether to rob it or skip it.
+4. Use a base condition to stop recursion.
+5. Use memoization to optimize repeated calculations.
+6. Return the maximum money that can be robbed and print it.
+
+
+
+Rules
+
+- If you rob a house, you cannot rob the next adjacent house.
+- At each index, you must decide:
+  - Rob the current house and move to i+2, OR
+  - Skip the current house and move to i+1.
+- The answer is the maximum value obtained from these choices.
+
+
+
+Input Format
+
+- An integer n.
+- n integers representing the money in each house.
+
+
+
+Output Format
+
+- Print a single integer representing the maximum money that can be robbed.
+
+
+Assumptions on Input
+
+- 1 <= n <= 10^5  
+- 0 <= A[i] <= 10^9  
+
+

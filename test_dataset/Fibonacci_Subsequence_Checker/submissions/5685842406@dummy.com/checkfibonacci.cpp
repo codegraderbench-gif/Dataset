@@ -1,0 +1,28 @@
+#include<simplecpp>
+main_program
+{
+    int a,a1,b,b1,c,d,M,n;
+    cin>>M;
+    a1=0;b1=1;n=0;
+    repeat(M)
+    {
+        cin>>d;
+        for(a=a1,b=b1;b<=5000;c=a,a=b,b=b+c)
+        {
+          if(d==a)
+          {
+            c=a;a1=b;b1=b+c;
+            n++;
+            break;
+          }
+        }
+    }
+    if(n==M)
+    {
+        cout<<"true";
+    }
+    else
+    {
+        cout<<"false";
+    }
+}

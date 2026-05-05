@@ -1,0 +1,18 @@
+Write a C++ program to calculate the number of possible sequences that can be formed under certain conditions using recursion. The program should define a recursive function 'combination(int n, int k)' which calculates the total number of ways to arrange 'n' and 'k' such that the count follows a specific recursive relationship.
+
+Code must fulfil these requirements:
+A. Input: Accept two integers, 'n' and 'k', from the user
+
+B. Recursive Function Definition: Define a recursive function 'int combination(int n, int k)' that follows the rules below:
+
+C. Base Cases:
+    1. If 'n == 1' and 'k >= 1', return '1'
+       (Only one way to arrange if one element is available but multiple positions exist.)
+    2. If 'k == 1' and 'n >= k', return 'n'
+       (If there’s only one position, the number of ways equals the number of elements available.)
+    3. If either 'n < 0' or 'k < 0', return '0'
+       (Negative values are invalid)
+
+D. Recursive Relation: combination(n, k) = combination(n - 1, k) + combination(n, k - 1)
+
+E. Function Call and Output

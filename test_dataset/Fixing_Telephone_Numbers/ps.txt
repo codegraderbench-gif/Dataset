@@ -1,0 +1,17 @@
+IIT Bombay telephone exchange office has been struggling with a problem that the phone system is getting mixed up and connecting callers to wrong numbers. The users dial a 4 digit number, and the telephone exchange needs to extend it to an 8 digit number by prefixing it with 2159 or 2576, according to certain rules (see below). However, it has been noticed that  when a user dials a 4-digit number, an old system which can handle only 8-digit numbers arbitrarily encodes it into two 4-digit numbers whose sum is the dialed number.
+
+You’ve been appointed to create a solution that will automatically translate the two 4-digit numbers received from the system into the correct 8-digit phone number. 
+Write a C++ program that accepts two non-negative integers as input from the user, adds them to get a 4-digit number xxxx (the number originally dialed), and prints out 2159xxxx or 2576xxxx, according to the following rules. Certain dialed numbers are invalid, and in those cases the output should simply say “invalid.”
+first digit of the dialed number xxxx	prefix	Output
+1xxx/3xxx/4xxx	2159	2159xxxx
+5xxx/7xxx/8xxx	2576	2576xxxx
+0xxxx/2xxx/6xxx/9xxx		invalid
+
+Input Format Two positive integers separated by a space.
+
+Output Format An 8-digit number, or invalid
+
+Assumptions on Input
+●	0 <= m <= 9999 (m may omit leading zeros).
+●	0 <= n <= 9999 (n may omit leading zeros).
+●	0 <= m + n <= 9999.

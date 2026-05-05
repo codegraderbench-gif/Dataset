@@ -1,0 +1,24 @@
+#include<simplecpp>
+main_program
+{
+    int M,a=0,b=1,c=0,n,i,k=0,t=0;
+    cin>>M;
+    t=M;
+    while(M>0)
+    {
+        cin>>n;
+            for(i=0;i<10;i++)
+            {
+                c=a+b;
+                if(n==0||n==1||n==c)
+                k++;
+            a=b;
+            b=c;
+            }
+            M--;
+    }
+    if(t==k)
+    cout<<"true";
+    else
+    cout<<"false";
+}

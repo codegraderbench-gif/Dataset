@@ -1,0 +1,63 @@
+Write a C++ program to collect a positive integer n from the user, and then collect n character strings from the user (containing only lower case alphabets and no other characters, not even spaces). The strings need not be of equal length but the maximum length of any string should be 11. The strings should be stored in an appropriate 2D array. Your program should then include the following:
+
+A function string_compare which takes two strings as input and returns 1 if the first string appears before the second string in alphabetical order, -1 if the second string appears before the first in alphabetical order, and 0 if the two strings are equal to each other. Do not use the inbuilt strcmp function. 
+A function string_sort which sorts the character strings using the mergesort algorithm taught in class. You are recommended to write a recursive implementation. You will automatically lose 50% of the marks for this program if you implemented the sorting within main. 
+Your program should then print out the strings in sorted alphabetical order, starting from the first to the last. Feel free to refer to the lecture slides for help. 
+
+Input Format
+integer n, and a set of n character strings
+
+
+Output Format
+Print out the strings in the suggested order, one string on a new line
+
+
+Constraints
+n is a positive integer, n <= 15
+For ease of display of the output, the maximum length of any of the strings should be 11, excluding the NULL character
+The character strings should contain only lower case alphabets
+
+
+Sample input and output
+
+
+
+
+Input
+
+Output
+
+4
+
+zebra
+
+lion
+
+tiger
+
+monkey
+
+
+
+lion
+
+monkey
+
+tiger
+
+zebra
+
+
+
+
+
+
+
+Note:  
+
+Do not write any C++ statements for printing general messages. For example, the following should NOT be present in your program: 
+cout << "Enter a number:",  
+cout << "The computed answer is", etc.  
+
+
+cout should be used to print only the computed final output. In addition, do not print unnecessary spaces unless specified in the program.

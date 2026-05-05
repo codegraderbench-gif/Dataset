@@ -1,0 +1,20 @@
+Write a C++ program to count the number of binary strings (strings containing only '0' and '1') of length 'n' that contain exactly 'k' pairs of consecutive 1s. You must deduce the logical stopping points (base cases) for your recursion by considering the physical constraints of binary strings. For example, consider what happens when 'k' is 0, what the maximum number of consecutive pairs could possibly be in a string of length 'n', or if it is physically possible to have 1 pair in a string of length 1.
+
+Code Requirements:
+
+1. Input:
+Read two integers 'n' and 'k' from the user.
+
+'n' is the length of the binary string.
+
+'k' is the number of consecutive pairs of 1s required.
+
+2. Recursive Function & Base Cases:
+Define a recursive function Bin(int n, int k) that returns the number of valid binary strings. Do not use arbitrary or hardcoded base cases. You must logically deduce and implement the correct base cases based on the physical constraints described in the context above.
+
+3. Recursive Relation:
+The function must follow this specific recursive relationship:
+Bin(n, k) = Bin(n-1, k) + Bin(n-2, k-1)
+
+4. Function Call:
+Call the recursive function from the main() function and print the result.

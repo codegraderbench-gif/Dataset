@@ -1,0 +1,12 @@
+You are given an infinite alternating series:
+1-1/2!+1/3!-1/4!+1/5!  ... 
+Your task is to compute the sum of the first N terms of this series. The series alternates in sign, with each term involving the reciprocal of a factorial.
+
+Example: If n = 1, the n terms of the series is just 1. Hence, answer is 1.000000
+
+Input Format: A single positive integer N where 1 ≤ N ≤ 15.
+
+Output Format
+	A single floating-point number representing the sum of the first N terms of the series, rounded to exactly 6 decimal places. 
+	To print exactly six digits after the decimal point, write std::cout << std::setprecision(6) << std::fixed << ans;. Here we assume that the answer is stored in variable ans.
+

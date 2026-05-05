@@ -1,0 +1,122 @@
+[
+    {
+        "id": 2,
+        "description": "Algorithm for calculating n-C-r",
+        "is_ai_grading_available": false,
+        "title": "criterion 1",
+        "program": 61,
+        "Ratings": [
+            {
+                "id": 4,
+                "description": "The loop has the correct multiplying term to keep the value within range",
+                "marks": 3.0,
+                "title": "A",
+                "criteria": 2
+            },
+            {
+                "id": 6,
+                "description": "Naive approach of calculating Factorials first, but 'correct'",
+                "marks": 1.0,
+                "title": "C",
+                "criteria": 2
+            },
+            {
+                "id": 5,
+                "description": "Tried a  loop with some term to keep the value within range, but not perfect",
+                "marks": 2.0,
+                "title": "B",
+                "criteria": 2
+            },
+            {
+                "id": 219,
+                "description": "Code not done or completely wrong",
+                "marks": 0.0,
+                "title": "D",
+                "criteria": 2
+            }
+        ]
+    },
+    {
+        "id": 134,
+        "description": "Eg Use of functions beyond what was instructed or any other nice quality",
+        "is_ai_grading_available": false,
+        "title": "Any Other Code Quality",
+        "program": 61,
+        "Ratings": [
+            {
+                "id": 290,
+                "description": "Some extra nice qualities",
+                "marks": 1.0,
+                "title": "A",
+                "criteria": 134
+            },
+            {
+                "id": 291,
+                "description": "Nothing Extra",
+                "marks": 0.0,
+                "title": "B",
+                "criteria": 134
+            }
+        ]
+    },
+    {
+        "id": 135,
+        "description": "Quality and number of comments",
+        "is_ai_grading_available": false,
+        "title": "comments",
+        "program": 61,
+        "Ratings": [
+            {
+                "id": 292,
+                "description": "Well Commented",
+                "marks": 2.0,
+                "title": "A",
+                "criteria": 135
+            },
+            {
+                "id": 293,
+                "description": "Ok Commented",
+                "marks": 1.0,
+                "title": "B",
+                "criteria": 135
+            },
+            {
+                "id": 294,
+                "description": "Poor or No Comments",
+                "marks": 0.0,
+                "title": "C",
+                "criteria": 135
+            }
+        ]
+    },
+    {
+        "id": 142,
+        "description": "Quality of variable names",
+        "is_ai_grading_available": false,
+        "title": "Variable Names",
+        "program": 61,
+        "Ratings": [
+            {
+                "id": 313,
+                "description": "Good Variable Names",
+                "marks": 2.0,
+                "title": "A",
+                "criteria": 142
+            },
+            {
+                "id": 314,
+                "description": "Ok variable names",
+                "marks": 1.0,
+                "title": "B",
+                "criteria": 142
+            },
+            {
+                "id": 315,
+                "description": "poor variable names",
+                "marks": 0.0,
+                "title": "C",
+                "criteria": 142
+            }
+        ]
+    }
+]

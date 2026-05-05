@@ -1,0 +1,68 @@
+A Pythagorean triple consists of three positive integers a, b, and c, such that a2 + b2 = c2. Write a program to accept two numbers from the user start and end and print the triplets (a, b, and c) within the range of start to end, both inclusive, but the triplets should not have any common factor. If no such triplets exist, then print 0. Note that the triplets should be in increasing order. See the example below for more details.
+
+
+
+Input format
+
+A single line containing two positive numbers start and end
+
+
+
+Output format
+
+Pythagorean triplets (in between start and end) and having no common factor. The triplet, a, b, and c, should be separated by a space, and each triplet should be printed on a different line.
+
+
+
+Constraints (Assume)
+
+1 <= start, end <= 10000
+
+start <= end
+
+
+
+Example
+
+start = 1 and end = 20
+
+The Pythogorean triplets i.e. three positive integers a, b, and c, such that a2 + b2 = c2 are
+
+3 4 5
+
+5 12 13
+
+6 8 10
+
+8 15 17
+
+9 12 15
+
+12 16 20
+
+
+
+However, the triplets, (6, 8, 10) has common factor 2, (9, 12, 15) has common factor 3, and (12, 16, 20) has common factor 4. So, these three triplets should not be included in the output. So, the final output would be
+
+3 4 5
+
+5 12 13
+
+8 15 17
+
+
+
+Also note that while printing, 
+
+each triplet should be (a < b < c). E.g. 5 < 12 < 13
+Triplets should be in increasing order. I.e. Let s denote the first triplet as a, b, and c, and the next one as a' b' c'. So, a < a'. Example: (5, 12, 13) appear before (8, 15, 17), as 5 < 8.
+ 
+
+Note: 
+
+Do not write any C++ statements for printing general messages. For example, the following should NOT be present in your program:
+cout << "Enter a number:", 
+cout << "The computed answer is", etc. 
+In addition, do not print unnecessary spaces unless specified in the program. 
+
+You just have to print the result.

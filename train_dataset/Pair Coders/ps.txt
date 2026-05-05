@@ -1,0 +1,41 @@
+A multinational company wants to form a team consisting of two programmers for an upcoming project. The team selection depends on three distinct skills:
+
+1. New Code
+2. Debugging
+3. Optimizing
+
+Each programmer has a value of either 0 or 1 for each skill:
+- 1 indicates the programmer is skilled in that area.
+- 0 indicates the programmer is not skilled in that area.
+
+Compatibility Condition:
+
+Two programmers A and B are considered compatible if all the following conditions are satisfied:
+
+1. Both programmers must be good at new code.
+   (Both A and B must have a value of 1 for "new code".)
+
+2. At least one programmer must be good at debugging.
+   (Either A or B must have a value of 1 for "debugging".)
+
+3. At least one programmer must be good at optimizing.
+   (Either A or B must have a value of 1 for "optimizing".)
+
+Write a C++ program to take the skill values of two programmers as input and determine whether they are compatible.
+
+If they are compatible, print:
+compatible
+
+Otherwise, print:
+not compatible
+
+Note:
+- Output must be in lowercase.
+- Do not print any extra messages or prompts.
+
+Input:
+Six integers representing the skills of two programmers:
+A_new A_debug A_opt B_new B_debug B_opt
+
+Output:
+Print "compatible" if conditions are satisfied, otherwise print "not compatible".

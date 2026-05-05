@@ -1,0 +1,28 @@
+#include<simplecpp>
+main_program{
+    char p1;
+    cin>>p1;
+    char p2;
+    cin>>p2;
+    char p; 
+    char r ; 
+    char s;
+    if(p1 == p2){
+        cout<<"T";
+    }
+    else if((p1 =='r') && (p2=='p')){
+        cout<<"2";
+    }else if((p1=='p') && (p2=='r')){
+        cout<<"1";
+    }else if((p1=='p') && (p2=='s')){
+        cout<<"2";
+    }
+    else if ((p1=='s') && (p2=='p')){
+        cout<<"1";
+    }else if((p1 =='s') && (p2='r')){
+        cout<<"2";
+    }
+    else if((p1=='r') &&(p2=='s')){
+        cout<<"1";
+}
+}

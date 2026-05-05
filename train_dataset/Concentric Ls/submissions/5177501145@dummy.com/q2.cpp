@@ -1,0 +1,39 @@
+#include<simplecpp>
+main_program{
+	int n;
+	cin>>n;
+	for(int i=1; i<=n; i++){
+		if(n%2==0){
+			if(i%2!=0){
+				repeat(i){
+					cout<<"o";}
+				repeat((n-i-1)/2){
+					cout<<"x"<<"o";}
+				cout<<"x"<<endl;
+			}
+			if(i%2==0){
+				repeat(i){
+					cout<<"x";}
+				repeat((n-i)/2){
+					cout<<"o"<<"x";}
+				cout<<endl;
+			}
+		}
+		if(n%2!=0){
+			if(i%2!=0){
+				repeat(i){
+					cout<<"o";}
+				repeat((n-i)/2){
+					cout<<"x"<<"o";}
+				cout<<endl;}
+			if(i%2==0){
+				repeat(i){
+					cout<<"x";}
+				repeat((n-i-1)/2){
+					cout<<"o"<<"x";}
+				cout<<"o"<<endl;
+			}
+		}
+	}
+}
+			

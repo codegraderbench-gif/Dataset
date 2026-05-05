@@ -1,0 +1,246 @@
+[
+    {
+        "id": 558,
+        "description": "Placeholder for penalty to be given for any reason",
+        "is_ai_grading_available": false,
+        "title": "Criterion 10",
+        "program": 22,
+        "Ratings": [
+            {
+                "id": 1081,
+                "description": "no penalty",
+                "marks": 0.0,
+                "title": "B",
+                "criteria": 558
+            },
+            {
+                "id": 1080,
+                "description": "Maximum penalty",
+                "marks": -1.0,
+                "title": "A",
+                "criteria": 558
+            }
+        ]
+    },
+    {
+        "id": 551,
+        "description": "is LCM calculated using GCD of numbers?",
+        "is_ai_grading_available": false,
+        "title": "Criterion 3",
+        "program": 22,
+        "Ratings": [
+            {
+                "id": 1064,
+                "description": "if the GCD of numbers is correctly calculated and was used to find the LCM of numbers",
+                "marks": 1.0,
+                "title": "A",
+                "criteria": 551
+            },
+            {
+                "id": 1065,
+                "description": "if GCD is not used to calculate the LCM of numbers",
+                "marks": 0.0,
+                "title": "B",
+                "criteria": 551
+            }
+        ]
+    },
+    {
+        "id": 549,
+        "description": "is a seperate function for LCM is called?",
+        "is_ai_grading_available": false,
+        "title": "Criterion 1",
+        "program": 22,
+        "Ratings": [
+            {
+                "id": 1060,
+                "description": "if a seperate function is written for LCM calculation",
+                "marks": 1.0,
+                "title": "A",
+                "criteria": 549
+            },
+            {
+                "id": 1061,
+                "description": "if seperate function is not written or directly written in the main function",
+                "marks": 0.0,
+                "title": "B",
+                "criteria": 549
+            }
+        ]
+    },
+    {
+        "id": 557,
+        "description": "Placeholder for extra marks to be given for any reason",
+        "is_ai_grading_available": false,
+        "title": "Criterion 9",
+        "program": 22,
+        "Ratings": [
+            {
+                "id": 1079,
+                "description": "No reason for extra marks",
+                "marks": 0.0,
+                "title": "B",
+                "criteria": 557
+            },
+            {
+                "id": 1078,
+                "description": "Modularity, Extra Functions Defined, some corrective marks for failed testcases",
+                "marks": 1.0,
+                "title": "A",
+                "criteria": 557
+            }
+        ]
+    },
+    {
+        "id": 556,
+        "description": "Quality of variable names",
+        "is_ai_grading_available": false,
+        "title": "Criterion 8",
+        "program": 22,
+        "Ratings": [
+            {
+                "id": 1077,
+                "description": "Poor Variable Names",
+                "marks": 0.0,
+                "title": "C",
+                "criteria": 556
+            },
+            {
+                "id": 1076,
+                "description": "Ok Variable Names",
+                "marks": 1.0,
+                "title": "B",
+                "criteria": 556
+            },
+            {
+                "id": 1075,
+                "description": "Good variable names",
+                "marks": 2.0,
+                "title": "A",
+                "criteria": 556
+            }
+        ]
+    },
+    {
+        "id": 555,
+        "description": "Quality and number of Comments",
+        "is_ai_grading_available": false,
+        "title": "Criterion 7",
+        "program": 22,
+        "Ratings": [
+            {
+                "id": 1074,
+                "description": "Poor Comments and Formatting",
+                "marks": 0.0,
+                "title": "C",
+                "criteria": 555
+            },
+            {
+                "id": 1073,
+                "description": "Ok Commented or Ok Formatted",
+                "marks": 1.0,
+                "title": "B",
+                "criteria": 555
+            },
+            {
+                "id": 1072,
+                "description": "Well Commented and Formatted",
+                "marks": 2.0,
+                "title": "A",
+                "criteria": 555
+            }
+        ]
+    },
+    {
+        "id": 554,
+        "description": "Overall program correctness",
+        "is_ai_grading_available": false,
+        "title": "Criterion 6",
+        "program": 22,
+        "Ratings": [
+            {
+                "id": 1071,
+                "description": "Problems are present in the code(eg: printing unnecessary strings, missing semicolons & braces, wrong/missing declarations, wrong header files)",
+                "marks": 1.0,
+                "title": "B",
+                "criteria": 554
+            },
+            {
+                "id": 1070,
+                "description": "\"Common requirements  of a Program are correct - i.e.\n \n- header (includes, using namespace, etc)\n- main syntax\n- variables declaration\n- overall syntax\"",
+                "marks": 2.0,
+                "title": "A",
+                "criteria": 554
+            }
+        ]
+    },
+    {
+        "id": 553,
+        "description": "is any standard library used to calculate LCM?",
+        "is_ai_grading_available": false,
+        "title": "Criterion 5",
+        "program": 22,
+        "Ratings": [
+            {
+                "id": 1069,
+                "description": "if standard library LCM is  used",
+                "marks": 0.0,
+                "title": "B",
+                "criteria": 553
+            },
+            {
+                "id": 1068,
+                "description": "if standard library LCM function is not used",
+                "marks": 1.0,
+                "title": "A",
+                "criteria": 553
+            }
+        ]
+    },
+    {
+        "id": 552,
+        "description": "is LCM function returning value to main function",
+        "is_ai_grading_available": false,
+        "title": "Criterion 4",
+        "program": 22,
+        "Ratings": [
+            {
+                "id": 1067,
+                "description": "if LCM function is not returning value correctly",
+                "marks": 0.0,
+                "title": "B",
+                "criteria": 552
+            },
+            {
+                "id": 1066,
+                "description": "if LCM is returning value correctly to main function",
+                "marks": 1.0,
+                "title": "A",
+                "criteria": 552
+            }
+        ]
+    },
+    {
+        "id": 550,
+        "description": "is LCM correctly implemented ?",
+        "is_ai_grading_available": false,
+        "title": "Criterion 2",
+        "program": 22,
+        "Ratings": [
+            {
+                "id": 1063,
+                "description": "if least common factor is not calculated directly",
+                "marks": 0.0,
+                "title": "B",
+                "criteria": 550
+            },
+            {
+                "id": 1062,
+                "description": "if the least common factor is correctly calculated by using loop and conditional execution",
+                "marks": 1.0,
+                "title": "A",
+                "criteria": 550
+            }
+        ]
+    }
+]

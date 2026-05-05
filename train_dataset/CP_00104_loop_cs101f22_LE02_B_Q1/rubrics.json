@@ -1,0 +1,152 @@
+[
+    {
+        "id": 74,
+        "description": "Quality of variable names",
+        "is_ai_grading_available": false,
+        "title": "Variable names",
+        "program": 11,
+        "Ratings": [
+            {
+                "id": 150,
+                "description": "Good Variable Names",
+                "marks": 2.0,
+                "title": "A",
+                "criteria": 74
+            },
+            {
+                "id": 151,
+                "description": "Ok variable names",
+                "marks": 1.0,
+                "title": "B",
+                "criteria": 74
+            },
+            {
+                "id": 152,
+                "description": "Poor Variable Names",
+                "marks": 0.0,
+                "title": "C",
+                "criteria": 74
+            }
+        ]
+    },
+    {
+        "id": 75,
+        "description": "Use of function beyond what was instructed or any other nice quality.",
+        "is_ai_grading_available": false,
+        "title": "Any other code quality",
+        "program": 11,
+        "Ratings": [
+            {
+                "id": 153,
+                "description": "Some extra nice qualities",
+                "marks": 1.0,
+                "title": "A",
+                "criteria": 75
+            },
+            {
+                "id": 154,
+                "description": "Nothing Extra",
+                "marks": 0.0,
+                "title": "B",
+                "criteria": 75
+            }
+        ]
+    },
+    {
+        "id": 34,
+        "description": "Whether babylonian method is correctly implemented",
+        "is_ai_grading_available": false,
+        "title": "Criterion 2",
+        "program": 11,
+        "Ratings": [
+            {
+                "id": 80,
+                "description": "tried in right somewhat direction",
+                "marks": 1.0,
+                "title": "C",
+                "criteria": 34
+            },
+            {
+                "id": 82,
+                "description": "totally wrong",
+                "marks": 0.0,
+                "title": "D",
+                "criteria": 34
+            },
+            {
+                "id": 35,
+                "description": "fully correct",
+                "marks": 3.0,
+                "title": "A",
+                "criteria": 34
+            },
+            {
+                "id": 36,
+                "description": "Almost correct",
+                "marks": 2.0,
+                "title": "B",
+                "criteria": 34
+            }
+        ]
+    },
+    {
+        "id": 35,
+        "description": "Whether babylonian method is implemented in a function",
+        "is_ai_grading_available": false,
+        "title": "Criterion 1",
+        "program": 11,
+        "Ratings": [
+            {
+                "id": 37,
+                "description": "Separate function is used and function signature is correct",
+                "marks": 2.0,
+                "title": "A",
+                "criteria": 35
+            },
+            {
+                "id": 38,
+                "description": "Separate function is used but function signature is not correct",
+                "marks": 1.0,
+                "title": "B",
+                "criteria": 35
+            },
+            {
+                "id": 85,
+                "description": "totally wrong",
+                "marks": 0.0,
+                "title": "C",
+                "criteria": 35
+            }
+        ]
+    },
+    {
+        "id": 73,
+        "description": "Quality and number of comments",
+        "is_ai_grading_available": false,
+        "title": "Comments",
+        "program": 11,
+        "Ratings": [
+            {
+                "id": 147,
+                "description": "Well Commented",
+                "marks": 2.0,
+                "title": "A",
+                "criteria": 73
+            },
+            {
+                "id": 148,
+                "description": "Ok Commented",
+                "marks": 1.0,
+                "title": "B",
+                "criteria": 73
+            },
+            {
+                "id": 149,
+                "description": "Poor or no comments",
+                "marks": 0.0,
+                "title": "C",
+                "criteria": 73
+            }
+        ]
+    }
+]

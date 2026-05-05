@@ -1,0 +1,161 @@
+[
+    {
+        "id": 117,
+        "description": "Quality and number of comments",
+        "is_ai_grading_available": false,
+        "title": "Comments",
+        "program": 50,
+        "Ratings": [
+            {
+                "id": 242,
+                "description": "Well Commented and Formatted",
+                "marks": 2.0,
+                "title": "A",
+                "criteria": 117
+            },
+            {
+                "id": 244,
+                "description": "Poor Comments and Formatting",
+                "marks": 0.0,
+                "title": "C",
+                "criteria": 117
+            },
+            {
+                "id": 243,
+                "description": "Ok Commented or Ok Formatted",
+                "marks": 1.0,
+                "title": "B",
+                "criteria": 117
+            }
+        ]
+    },
+    {
+        "id": 118,
+        "description": "Quality of Variable Names",
+        "is_ai_grading_available": false,
+        "title": "Variable Names",
+        "program": 50,
+        "Ratings": [
+            {
+                "id": 246,
+                "description": "Ok Variable Name",
+                "marks": 1.0,
+                "title": "B",
+                "criteria": 118
+            },
+            {
+                "id": 245,
+                "description": "Good variable names",
+                "marks": 2.0,
+                "title": "A",
+                "criteria": 118
+            },
+            {
+                "id": 247,
+                "description": "Poor Variable Names",
+                "marks": 0.0,
+                "title": "C",
+                "criteria": 118
+            }
+        ]
+    },
+    {
+        "id": 119,
+        "description": "Correct I/O incl. Format",
+        "is_ai_grading_available": false,
+        "title": "Criterion 4",
+        "program": 50,
+        "Ratings": [
+            {
+                "id": 248,
+                "description": "I/O Handled correctly",
+                "marks": 1.0,
+                "title": "A",
+                "criteria": 119
+            },
+            {
+                "id": 249,
+                "description": "Error in I/O",
+                "marks": 0.0,
+                "title": "B",
+                "criteria": 119
+            }
+        ]
+    },
+    {
+        "id": 116,
+        "description": "E.g. Use of functions beyond what was instructed or any other code quality",
+        "is_ai_grading_available": false,
+        "title": "Any other Code Quality",
+        "program": 50,
+        "Ratings": [
+            {
+                "id": 241,
+                "description": "No Extra Things",
+                "marks": 0.0,
+                "title": "B",
+                "criteria": 116
+            },
+            {
+                "id": 240,
+                "description": "Modularity, Extra Functions Defined",
+                "marks": 1.0,
+                "title": "A",
+                "criteria": 116
+            }
+        ]
+    },
+    {
+        "id": 120,
+        "description": "Proper Typecasting",
+        "is_ai_grading_available": false,
+        "title": "Criterion 5",
+        "program": 50,
+        "Ratings": [
+            {
+                "id": 250,
+                "description": "Float Variable Used",
+                "marks": 1.0,
+                "title": "A",
+                "criteria": 120
+            },
+            {
+                "id": 251,
+                "description": "Wrong datatype usage",
+                "marks": 0.0,
+                "title": "B",
+                "criteria": 120
+            }
+        ]
+    },
+    {
+        "id": 121,
+        "description": "Correctness of Answer",
+        "is_ai_grading_available": false,
+        "title": "Criterion 6",
+        "program": 50,
+        "Ratings": [
+            {
+                "id": 254,
+                "description": "Code completely wrong",
+                "marks": 0.0,
+                "title": "C",
+                "criteria": 121
+            },
+            {
+                "id": 252,
+                "description": "Final answer completely correct",
+                "marks": 2.0,
+                "title": "A",
+                "criteria": 121
+            },
+            {
+                "id": 253,
+                "description": "Individual Terms Calculated correctly but error in final answer, or some other mistake",
+                "marks": 1.0,
+                "title": "B",
+                "criteria": 121
+            }
+        ]
+    }
+]

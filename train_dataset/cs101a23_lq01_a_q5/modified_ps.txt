@@ -1,0 +1,1 @@
+ Write a program that takes two positive integers A and B as input, passes them to a function that computes the LCM, and finally prints the result in the main function.

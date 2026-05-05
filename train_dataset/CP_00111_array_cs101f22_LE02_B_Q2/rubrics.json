@@ -1,0 +1,145 @@
+[
+    {
+        "id": 86,
+        "description": "Quality and number of comments",
+        "is_ai_grading_available": false,
+        "title": "Comments",
+        "program": 12,
+        "Ratings": [
+            {
+                "id": 178,
+                "description": "Well Commented",
+                "marks": 2.0,
+                "title": "A",
+                "criteria": 86
+            },
+            {
+                "id": 179,
+                "description": "Ok Commented",
+                "marks": 1.0,
+                "title": "B",
+                "criteria": 86
+            },
+            {
+                "id": 180,
+                "description": "Poor or No Comments",
+                "marks": 0.0,
+                "title": "C",
+                "criteria": 86
+            }
+        ]
+    },
+    {
+        "id": 55,
+        "description": "Space Complexity",
+        "is_ai_grading_available": false,
+        "title": "Criterion 2",
+        "program": 12,
+        "Ratings": [
+            {
+                "id": 104,
+                "description": "Done in O(n) space",
+                "marks": 1.0,
+                "title": "B",
+                "criteria": 55
+            },
+            {
+                "id": 102,
+                "description": "Done in O(1) space",
+                "marks": 2.0,
+                "title": "A",
+                "criteria": 55
+            },
+            {
+                "id": 273,
+                "description": "Anything worse or wrong",
+                "marks": 0.0,
+                "title": "C",
+                "criteria": 55
+            }
+        ]
+    },
+    {
+        "id": 54,
+        "description": "N^2 Algorithm",
+        "is_ai_grading_available": false,
+        "title": "Criterion 1",
+        "program": 12,
+        "Ratings": [
+            {
+                "id": 100,
+                "description": "If used higher time complexity or partially correct",
+                "marks": 1.0,
+                "title": "B",
+                "criteria": 54
+            },
+            {
+                "id": 98,
+                "description": "Fully Correct",
+                "marks": 3.0,
+                "title": "A",
+                "criteria": 54
+            },
+            {
+                "id": 101,
+                "description": "Code Not There or Totally Wrong",
+                "marks": 0.0,
+                "title": "D",
+                "criteria": 54
+            }
+        ]
+    },
+    {
+        "id": 85,
+        "description": "Quality of variable names",
+        "is_ai_grading_available": false,
+        "title": "Variable Names",
+        "program": 12,
+        "Ratings": [
+            {
+                "id": 175,
+                "description": "Good Variables Names",
+                "marks": 2.0,
+                "title": "A",
+                "criteria": 85
+            },
+            {
+                "id": 176,
+                "description": "Ok Variable Names",
+                "marks": 1.0,
+                "title": "B",
+                "criteria": 85
+            },
+            {
+                "id": 177,
+                "description": "Poor Naming of Variables",
+                "marks": 0.0,
+                "title": "C",
+                "criteria": 85
+            }
+        ]
+    },
+    {
+        "id": 87,
+        "description": "Eg Use of functions beyond what was instructed or any other nice quality",
+        "is_ai_grading_available": false,
+        "title": "Any Other Code Quality",
+        "program": 12,
+        "Ratings": [
+            {
+                "id": 182,
+                "description": "Nothing Extra",
+                "marks": 0.0,
+                "title": "B",
+                "criteria": 87
+            },
+            {
+                "id": 181,
+                "description": "Some extra nice qualities",
+                "marks": 1.0,
+                "title": "A",
+                "criteria": 87
+            }
+        ]
+    }
+]

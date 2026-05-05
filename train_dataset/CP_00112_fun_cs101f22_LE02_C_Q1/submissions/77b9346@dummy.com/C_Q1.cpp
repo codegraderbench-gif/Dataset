@@ -1,0 +1,34 @@
+#include<simplecpp>
+main_program{
+
+int n;
+cin>>n;
+
+int A[n];
+for (int i=0;i<n;i++){
+cin>>A[i];
+}
+
+int isIncreasingDecreasing(int *A, int n){
+for (int i=0;i<n;i++){
+
+if (A[i]<A[i+1]);
+return 1;
+
+
+else if (A[i]>A[i+1]);
+return 2;
+
+
+else;
+return 3;
+}
+}
+
+
+int t;
+
+t = isIncreasingDecreasing (A,n);
+cout<<t;
+
+}

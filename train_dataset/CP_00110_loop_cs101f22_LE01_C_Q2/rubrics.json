@@ -1,0 +1,182 @@
+[
+    {
+        "id": 70,
+        "description": "Quality and number of comments",
+        "is_ai_grading_available": false,
+        "title": "Comments",
+        "program": 9,
+        "Ratings": [
+            {
+                "id": 139,
+                "description": "Well Commented",
+                "marks": 2.0,
+                "title": "A",
+                "criteria": 70
+            },
+            {
+                "id": 140,
+                "description": "Okay Commented",
+                "marks": 1.0,
+                "title": "B",
+                "criteria": 70
+            },
+            {
+                "id": 141,
+                "description": "Poor or No Comment",
+                "marks": 0.0,
+                "title": "C",
+                "criteria": 70
+            }
+        ]
+    },
+    {
+        "id": 71,
+        "description": "Quality of variable names",
+        "is_ai_grading_available": false,
+        "title": "Variable Names",
+        "program": 9,
+        "Ratings": [
+            {
+                "id": 142,
+                "description": "Good variable names",
+                "marks": 2.0,
+                "title": "A",
+                "criteria": 71
+            },
+            {
+                "id": 143,
+                "description": "Ok variable names",
+                "marks": 1.0,
+                "title": "B",
+                "criteria": 71
+            },
+            {
+                "id": 144,
+                "description": "Poor variable names",
+                "marks": 0.0,
+                "title": "C",
+                "criteria": 71
+            }
+        ]
+    },
+    {
+        "id": 72,
+        "description": "Eg Use of functions beyond what was instructed or any other nice quality",
+        "is_ai_grading_available": false,
+        "title": "Any other code quality",
+        "program": 9,
+        "Ratings": [
+            {
+                "id": 145,
+                "description": "Some extra nice qualities",
+                "marks": 1.0,
+                "title": "A",
+                "criteria": 72
+            },
+            {
+                "id": 146,
+                "description": "No Qualities",
+                "marks": 0.0,
+                "title": "B",
+                "criteria": 72
+            }
+        ]
+    },
+    {
+        "id": 56,
+        "description": "Divisibility by k=2 checked and number reduced.",
+        "is_ai_grading_available": false,
+        "title": "Criterion 1",
+        "program": 9,
+        "Ratings": [
+            {
+                "id": 105,
+                "description": "Fully Correct",
+                "marks": 2.0,
+                "title": "A",
+                "criteria": 56
+            },
+            {
+                "id": 106,
+                "description": "Just divisibility checked but number not reduced",
+                "marks": 1.0,
+                "title": "B",
+                "criteria": 56
+            },
+            {
+                "id": 275,
+                "description": "Totally wrong",
+                "marks": 0.0,
+                "title": "C",
+                "criteria": 56
+            }
+        ]
+    },
+    {
+        "id": 57,
+        "description": "Divisibility by k=3 checked and number reduced.",
+        "is_ai_grading_available": false,
+        "title": "Criterion 2",
+        "program": 9,
+        "Ratings": [
+            {
+                "id": 107,
+                "description": "Fully Correct",
+                "marks": 2.0,
+                "title": "A",
+                "criteria": 57
+            },
+            {
+                "id": 108,
+                "description": "Just divisibility checked but number not reduced",
+                "marks": 1.0,
+                "title": "B",
+                "criteria": 57
+            },
+            {
+                "id": 276,
+                "description": "Totally wrong",
+                "marks": 0.0,
+                "title": "C",
+                "criteria": 57
+            }
+        ]
+    },
+    {
+        "id": 58,
+        "description": "K repetitively incremeneted by 2 and divisibility by k is checked and number is reduced.",
+        "is_ai_grading_available": false,
+        "title": "Criterion 3",
+        "program": 9,
+        "Ratings": [
+            {
+                "id": 111,
+                "description": "Tried Something in somewhat right direction",
+                "marks": 1.0,
+                "title": "C",
+                "criteria": 58
+            },
+            {
+                "id": 112,
+                "description": "Code not there or totally wrong.",
+                "marks": 0.0,
+                "title": "D",
+                "criteria": 58
+            },
+            {
+                "id": 109,
+                "description": "Fully Correct",
+                "marks": 3.0,
+                "title": "A",
+                "criteria": 58
+            },
+            {
+                "id": 110,
+                "description": "Almost Correct",
+                "marks": 2.0,
+                "title": "B",
+                "criteria": 58
+            }
+        ]
+    }
+]

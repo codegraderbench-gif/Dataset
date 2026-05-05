@@ -1,0 +1,24 @@
+#include <simplecpp>
+
+main_program {
+int n;
+
+
+
+
+cin >> n;
+if ((n<0) && (n%2==0))
+cout << (1.0*n)/2 << endl;
+if ((n<0) && (n%2==-1))
+cout << n*n << endl;
+if ((n>0) && (n%2==0))
+cout << (1.0*n)/3 << endl;
+if ((n>0) && (n%2==1))
+cout << n*n*n << endl;
+if (n==0)
+cout << "00" << endl;
+
+}
+
+
+

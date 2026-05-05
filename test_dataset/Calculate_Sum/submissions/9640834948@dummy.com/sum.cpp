@@ -1,0 +1,24 @@
+#include<iostream>
+using namespace std;
+
+int main(){
+    int N;
+    cin>>N;
+    int arr[100];
+    for(int i=0;i<N;++i){
+        cin>>arr[i];
+    }
+    int X;
+    cin>>X;
+
+    for(int i=N-1;i>=0;--i){
+        cout<<arr[i]<<" ";
+    }
+    cout<<endl;
+    int sum=0;
+    for(int i=0;i<N;++i){
+        if(arr[i]>X) sum=sum+arr[i];
+    }
+    cout<<sum;
+
+}

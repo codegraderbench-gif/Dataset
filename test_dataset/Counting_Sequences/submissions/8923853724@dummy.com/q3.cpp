@@ -1,0 +1,15 @@
+#include<iostream>
+using namespace std;
+
+int C(int n,int k){
+    if(k==0 || n==0)   return 0;
+    else if(k==1)      return n;
+    else return C(n-1,k)+C(n,k-1);
+}
+
+int main(){
+    int n,k;
+    cin >> n >> k;
+    cout << C(n,k) << endl ;
+    return 0;
+} 

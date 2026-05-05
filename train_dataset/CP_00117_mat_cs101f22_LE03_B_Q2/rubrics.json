@@ -1,0 +1,152 @@
+[
+    {
+        "id": 60,
+        "description": "quality and number of comments",
+        "is_ai_grading_available": false,
+        "title": "Comments",
+        "program": 6,
+        "Ratings": [
+            {
+                "id": 113,
+                "description": "Well commented",
+                "marks": 2.0,
+                "title": "A",
+                "criteria": 60
+            },
+            {
+                "id": 114,
+                "description": "okay commented",
+                "marks": 1.0,
+                "title": "B",
+                "criteria": 60
+            },
+            {
+                "id": 115,
+                "description": "poor or no comments",
+                "marks": 0.0,
+                "title": "C",
+                "criteria": 60
+            }
+        ]
+    },
+    {
+        "id": 61,
+        "description": "quality of variable names",
+        "is_ai_grading_available": false,
+        "title": "Variable Names",
+        "program": 6,
+        "Ratings": [
+            {
+                "id": 116,
+                "description": "good variable names",
+                "marks": 2.0,
+                "title": "A",
+                "criteria": 61
+            },
+            {
+                "id": 117,
+                "description": "ok variablenames",
+                "marks": 1.0,
+                "title": "B",
+                "criteria": 61
+            },
+            {
+                "id": 118,
+                "description": "poor naming of variables",
+                "marks": 0.0,
+                "title": "C",
+                "criteria": 61
+            }
+        ]
+    },
+    {
+        "id": 62,
+        "description": "Eg Use of functions beyond what was instructed or any other nice quality",
+        "is_ai_grading_available": false,
+        "title": "Any other code quality",
+        "program": 6,
+        "Ratings": [
+            {
+                "id": 119,
+                "description": "Some extra nice qualities",
+                "marks": 1.0,
+                "title": "A",
+                "criteria": 62
+            },
+            {
+                "id": 120,
+                "description": "nothing extra",
+                "marks": 0.0,
+                "title": "D",
+                "criteria": 62
+            }
+        ]
+    },
+    {
+        "id": 31,
+        "description": "Product calculation code (separate transpose matrix should not be created)",
+        "is_ai_grading_available": false,
+        "title": "Criterion 1",
+        "program": 6,
+        "Ratings": [
+            {
+                "id": 55,
+                "description": "Tried something in somewhat right direction",
+                "marks": 1.0,
+                "title": "C",
+                "criteria": 31
+            },
+            {
+                "id": 56,
+                "description": "Code not there or totally wrong",
+                "marks": 0.0,
+                "title": "D",
+                "criteria": 31
+            },
+            {
+                "id": 33,
+                "description": "Fully corrrect",
+                "marks": 3.0,
+                "title": "A",
+                "criteria": 31
+            },
+            {
+                "id": 34,
+                "description": "Almost correct",
+                "marks": 2.0,
+                "title": "B",
+                "criteria": 31
+            }
+        ]
+    },
+    {
+        "id": 14,
+        "description": "Overall calculation is in the function.",
+        "is_ai_grading_available": false,
+        "title": "Criterion 2",
+        "program": 6,
+        "Ratings": [
+            {
+                "id": 29,
+                "description": "Function written as per given signature",
+                "marks": 2.0,
+                "title": "A",
+                "criteria": 14
+            },
+            {
+                "id": 30,
+                "description": "Function written but not as per signature, or some other partially wrong",
+                "marks": 1.0,
+                "title": "B",
+                "criteria": 14
+            },
+            {
+                "id": 125,
+                "description": "Not done in function",
+                "marks": 0.0,
+                "title": "C",
+                "criteria": 14
+            }
+        ]
+    }
+]

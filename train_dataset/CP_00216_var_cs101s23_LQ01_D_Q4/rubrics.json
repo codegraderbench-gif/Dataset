@@ -1,0 +1,182 @@
+[
+    {
+        "id": 136,
+        "description": "Eg Use of functions beyond what was instructed or any other nice quality",
+        "is_ai_grading_available": false,
+        "title": "Any Other Code Quality",
+        "program": 52,
+        "Ratings": [
+            {
+                "id": 295,
+                "description": "Some extra nice qualities",
+                "marks": 1.0,
+                "title": "A",
+                "criteria": 136
+            },
+            {
+                "id": 296,
+                "description": "Nothing extra",
+                "marks": 0.0,
+                "title": "B",
+                "criteria": 136
+            }
+        ]
+    },
+    {
+        "id": 137,
+        "description": "Quality and number of comments",
+        "is_ai_grading_available": false,
+        "title": "Comments",
+        "program": 52,
+        "Ratings": [
+            {
+                "id": 297,
+                "description": "Well Commented",
+                "marks": 2.0,
+                "title": "A",
+                "criteria": 137
+            },
+            {
+                "id": 298,
+                "description": "Ok Commented",
+                "marks": 1.0,
+                "title": "B",
+                "criteria": 137
+            },
+            {
+                "id": 299,
+                "description": "Poor or No Comments",
+                "marks": 0.0,
+                "title": "C",
+                "criteria": 137
+            }
+        ]
+    },
+    {
+        "id": 138,
+        "description": "Quality of variable names",
+        "is_ai_grading_available": false,
+        "title": "Variable names",
+        "program": 52,
+        "Ratings": [
+            {
+                "id": 300,
+                "description": "good variable names",
+                "marks": 2.0,
+                "title": "A",
+                "criteria": 138
+            },
+            {
+                "id": 301,
+                "description": "Ok Variable Name",
+                "marks": 1.0,
+                "title": "B",
+                "criteria": 138
+            },
+            {
+                "id": 302,
+                "description": "Poor Variable Names",
+                "marks": 0.0,
+                "title": "C",
+                "criteria": 138
+            }
+        ]
+    },
+    {
+        "id": 139,
+        "description": "Correct I/O incl. Format",
+        "is_ai_grading_available": false,
+        "title": "criterion 4",
+        "program": 52,
+        "Ratings": [
+            {
+                "id": 303,
+                "description": "I/O Handled correctly",
+                "marks": 1.0,
+                "title": "A",
+                "criteria": 139
+            },
+            {
+                "id": 304,
+                "description": "Error in I/O",
+                "marks": 0.0,
+                "title": "B",
+                "criteria": 139
+            }
+        ]
+    },
+    {
+        "id": 140,
+        "description": "Leap Year Calculation",
+        "is_ai_grading_available": false,
+        "title": "criterion 5",
+        "program": 52,
+        "Ratings": [
+            {
+                "id": 305,
+                "description": "All years correct (incl. Year % 400 = 0)",
+                "marks": 3.0,
+                "title": "A",
+                "criteria": 140
+            },
+            {
+                "id": 306,
+                "description": "Centuary Leap Year Correct (Year % 100 = 0 but Year % 400 != 0)",
+                "marks": 2.0,
+                "title": "B",
+                "criteria": 140
+            },
+            {
+                "id": 307,
+                "description": "Normal Leap Year correct (Year % 4 = 0 but Year % 100 != 0)",
+                "marks": 1.0,
+                "title": "C",
+                "criteria": 140
+            },
+            {
+                "id": 308,
+                "description": "Non-Leap Year also wrong (Year % 4 != 0)",
+                "marks": 0.0,
+                "title": "D",
+                "criteria": 140
+            }
+        ]
+    },
+    {
+        "id": 141,
+        "description": "Sunday Date Calculation (ASSUMING Leap year calculation is correct)",
+        "is_ai_grading_available": false,
+        "title": "criterion 6",
+        "program": 52,
+        "Ratings": [
+            {
+                "id": 312,
+                "description": "No code or completely wrong code",
+                "marks": 0.0,
+                "title": "D",
+                "criteria": 141
+            },
+            {
+                "id": 309,
+                "description": "Code correct for Leap and Non leap yeat",
+                "marks": 3.0,
+                "title": "A",
+                "criteria": 141
+            },
+            {
+                "id": 310,
+                "description": "Code almost correct for Leap and Non leap year, some small mistake",
+                "marks": 2.0,
+                "title": "B",
+                "criteria": 141
+            },
+            {
+                "id": 311,
+                "description": "Code mostly incorrect,some attempt made in the right direction",
+                "marks": 1.0,
+                "title": "C",
+                "criteria": 141
+            }
+        ]
+    }
+]

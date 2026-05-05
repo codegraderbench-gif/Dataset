@@ -1,0 +1,269 @@
+[
+    {
+        "id": 259,
+        "description": "Reading Input datatype",
+        "is_ai_grading_available": false,
+        "title": "Criterion 2",
+        "program": 18,
+        "Ratings": [
+            {
+                "id": 1137,
+                "description": "Fails To Read Input or reads a different datatype",
+                "marks": 0.0,
+                "title": "B",
+                "criteria": 259
+            },
+            {
+                "id": 398,
+                "description": "Correctly Reads an integer as input",
+                "marks": 1.0,
+                "title": "A",
+                "criteria": 259
+            }
+        ]
+    },
+    {
+        "id": 12,
+        "description": "Overall program correctness",
+        "is_ai_grading_available": false,
+        "title": "Criterion 1",
+        "program": 18,
+        "Ratings": [
+            {
+                "id": 32,
+                "description": "Problems are present in the code(eg: printing unnecessary strings, missing semicolons & braces, wrong/missing declarations, wrong header files)",
+                "marks": 1.0,
+                "title": "B",
+                "criteria": 12
+            },
+            {
+                "id": 31,
+                "description": "\"Common requirements  of a Program are correct - i.e.\n \n- header (includes, using namespace, etc)\n- main syntax\n- variables declaration\n- overall syntax\"",
+                "marks": 2.0,
+                "title": "A",
+                "criteria": 12
+            }
+        ]
+    },
+    {
+        "id": 587,
+        "description": "Placeholder for extra marks to be given for any reason",
+        "is_ai_grading_available": false,
+        "title": "Criterion 3",
+        "program": 18,
+        "Ratings": [
+            {
+                "id": 1139,
+                "description": "No reason for extra marks",
+                "marks": 0.0,
+                "title": "B",
+                "criteria": 587
+            },
+            {
+                "id": 1138,
+                "description": "Modularity, Extra Functions Defined, some corrective marks for failed testcases",
+                "marks": 1.0,
+                "title": "A",
+                "criteria": 587
+            }
+        ]
+    },
+    {
+        "id": 588,
+        "description": "Quality and number of Comments",
+        "is_ai_grading_available": false,
+        "title": "Criterion 4",
+        "program": 18,
+        "Ratings": [
+            {
+                "id": 1142,
+                "description": "Poor Comments and Formatting",
+                "marks": 0.0,
+                "title": "C",
+                "criteria": 588
+            },
+            {
+                "id": 1141,
+                "description": "Ok Commented or Ok Formatted",
+                "marks": 1.0,
+                "title": "B",
+                "criteria": 588
+            },
+            {
+                "id": 1140,
+                "description": "Well Commented and Formatted",
+                "marks": 2.0,
+                "title": "A",
+                "criteria": 588
+            }
+        ]
+    },
+    {
+        "id": 589,
+        "description": "Quality of variable names",
+        "is_ai_grading_available": false,
+        "title": "Criterion 5",
+        "program": 18,
+        "Ratings": [
+            {
+                "id": 1145,
+                "description": "Poor Variable Names",
+                "marks": 0.0,
+                "title": "C",
+                "criteria": 589
+            },
+            {
+                "id": 1144,
+                "description": "Ok Variable Names",
+                "marks": 1.0,
+                "title": "B",
+                "criteria": 589
+            },
+            {
+                "id": 1143,
+                "description": "Good variable names",
+                "marks": 2.0,
+                "title": "A",
+                "criteria": 589
+            }
+        ]
+    },
+    {
+        "id": 590,
+        "description": "Placeholder for penalty to be given for any reason",
+        "is_ai_grading_available": false,
+        "title": "Criterion 6",
+        "program": 18,
+        "Ratings": [
+            {
+                "id": 1147,
+                "description": "no penalty",
+                "marks": 0.0,
+                "title": "B",
+                "criteria": 590
+            },
+            {
+                "id": 1146,
+                "description": "Maximum penalty",
+                "marks": -1.0,
+                "title": "A",
+                "criteria": 590
+            }
+        ]
+    },
+    {
+        "id": 591,
+        "description": "Is each digit of the original number correctly extracted",
+        "is_ai_grading_available": false,
+        "title": "Criterion 7",
+        "program": 18,
+        "Ratings": [
+            {
+                "id": 1149,
+                "description": "The digits are neither extracted correctly nor stored in the reverse fashion",
+                "marks": 0.0,
+                "title": "B",
+                "criteria": 591
+            },
+            {
+                "id": 1148,
+                "description": "Each digit is correctly extracted using modulo 10",
+                "marks": 1.0,
+                "title": "A",
+                "criteria": 591
+            }
+        ]
+    },
+    {
+        "id": 592,
+        "description": "Are the digits being correctly updated and utilised to calculate the number's reverse",
+        "is_ai_grading_available": false,
+        "title": "Criterion 8",
+        "program": 18,
+        "Ratings": [
+            {
+                "id": 1151,
+                "description": "The update of the number's reverse isn't done correctly",
+                "marks": 0.0,
+                "title": "B",
+                "criteria": 592
+            },
+            {
+                "id": 1150,
+                "description": "The digits from last to first digit of the number are correctly added to the reversed number",
+                "marks": 1.0,
+                "title": "A",
+                "criteria": 592
+            }
+        ]
+    },
+    {
+        "id": 593,
+        "description": "Is the loop iterated correctly for updating all digits of the number to the final number",
+        "is_ai_grading_available": false,
+        "title": "Criterion 9",
+        "program": 18,
+        "Ratings": [
+            {
+                "id": 1153,
+                "description": "Wrong loop which runs for an incorrect number of times causing a different final number",
+                "marks": 0.0,
+                "title": "B",
+                "criteria": 593
+            },
+            {
+                "id": 1152,
+                "description": "Correct while or for loop which runs till the correct reversal happens and then terminates",
+                "marks": 1.0,
+                "title": "A",
+                "criteria": 593
+            }
+        ]
+    },
+    {
+        "id": 594,
+        "description": "Is calculated reverse of the number correctly compared with the original number",
+        "is_ai_grading_available": false,
+        "title": "Criterion 10",
+        "program": 18,
+        "Ratings": [
+            {
+                "id": 1155,
+                "description": "Comparison not done or wrongly done.",
+                "marks": 0.0,
+                "title": "B",
+                "criteria": 594
+            },
+            {
+                "id": 1154,
+                "description": "Comparison operation written Correctly.",
+                "marks": 1.0,
+                "title": "A",
+                "criteria": 594
+            }
+        ]
+    },
+    {
+        "id": 595,
+        "description": "Array usage",
+        "is_ai_grading_available": false,
+        "title": "Criterion 11",
+        "program": 18,
+        "Ratings": [
+            {
+                "id": 1157,
+                "description": "Arrays used",
+                "marks": 0.0,
+                "title": "B",
+                "criteria": 595
+            },
+            {
+                "id": 1156,
+                "description": "No arrays used",
+                "marks": 1.0,
+                "title": "A",
+                "criteria": 595
+            }
+        ]
+    }
+]

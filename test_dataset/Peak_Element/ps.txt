@@ -1,0 +1,7 @@
+Write a C++ program that accepts a dynamically sized array and performs the following operations:
+
+Initialization: Accept an integer n denoting the array size, followed by n integer elements.
+
+Reverse Traversal: Output the array elements in reverse sequence, space-separated, on a single line.
+
+Peak Detection: Identify all "peak" elements within the array. A peak is strictly defined as an element that is greater than both its preceding and succeeding neighbors. Print the 0-based indices of all identified peaks on a new line, separated by spaces. If the array contains no peaks, leave the second line blank.

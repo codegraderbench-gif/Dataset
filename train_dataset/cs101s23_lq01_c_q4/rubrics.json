@@ -1,0 +1,184 @@
+[
+    {
+        "id": 181,
+        "description": "Check whether the common factors are calculated correctly",
+        "is_ai_grading_available": false,
+        "title": "Criterion 1",
+        "program": 59,
+        "Ratings": [
+            {
+                "id": 357,
+                "description": "incorrect",
+                "marks": 0.0,
+                "title": "B",
+                "criteria": 181
+            },
+            {
+                "id": 356,
+                "description": "correct",
+                "marks": 1.0,
+                "title": "A",
+                "criteria": 181
+            }
+        ]
+    },
+    {
+        "id": 183,
+        "description": "Are triplets calculated ?",
+        "is_ai_grading_available": false,
+        "title": "Criterion 2",
+        "program": 59,
+        "Ratings": [
+            {
+                "id": 880,
+                "description": "Not calculated",
+                "marks": 0.0,
+                "title": "C",
+                "criteria": 183
+            },
+            {
+                "id": 363,
+                "description": "Calculated incorrectly",
+                "marks": 1.0,
+                "title": "B",
+                "criteria": 183
+            },
+            {
+                "id": 362,
+                "description": "Calculated Correctly",
+                "marks": 2.0,
+                "title": "A",
+                "criteria": 183
+            }
+        ]
+    },
+    {
+        "id": 241,
+        "description": "Are triplets printed in increasing order?",
+        "is_ai_grading_available": false,
+        "title": "Criterion 3",
+        "program": 59,
+        "Ratings": [
+            {
+                "id": 391,
+                "description": "Incorrect",
+                "marks": 0.0,
+                "title": "B",
+                "criteria": 241
+            },
+            {
+                "id": 390,
+                "description": "correct",
+                "marks": 1.0,
+                "title": "A",
+                "criteria": 241
+            }
+        ]
+    },
+    {
+        "id": 461,
+        "description": "Quality of variable names",
+        "is_ai_grading_available": false,
+        "title": "Criterion 4",
+        "program": 59,
+        "Ratings": [
+            {
+                "id": 883,
+                "description": "Poor Variable Names",
+                "marks": 0.0,
+                "title": "C",
+                "criteria": 461
+            },
+            {
+                "id": 882,
+                "description": "Ok Variable Names",
+                "marks": 1.0,
+                "title": "B",
+                "criteria": 461
+            },
+            {
+                "id": 881,
+                "description": "Good variable names",
+                "marks": 2.0,
+                "title": "A",
+                "criteria": 461
+            }
+        ]
+    },
+    {
+        "id": 462,
+        "description": "Quality and number of Comments",
+        "is_ai_grading_available": false,
+        "title": "Criterion 5",
+        "program": 59,
+        "Ratings": [
+            {
+                "id": 886,
+                "description": "Poor Comments and Formatting",
+                "marks": 0.0,
+                "title": "C",
+                "criteria": 462
+            },
+            {
+                "id": 885,
+                "description": "Ok Commented or Ok Formatted",
+                "marks": 1.0,
+                "title": "B",
+                "criteria": 462
+            },
+            {
+                "id": 884,
+                "description": "Well Commented and Formatted",
+                "marks": 2.0,
+                "title": "A",
+                "criteria": 462
+            }
+        ]
+    },
+    {
+        "id": 463,
+        "description": "Placeholder for extra marks to be given for any reason",
+        "is_ai_grading_available": false,
+        "title": "Criterion 6",
+        "program": 59,
+        "Ratings": [
+            {
+                "id": 888,
+                "description": "No reason for extra marks",
+                "marks": 0.0,
+                "title": "B",
+                "criteria": 463
+            },
+            {
+                "id": 887,
+                "description": "Modularity, Extra Functions Defined, some corrective marks for failed testcases",
+                "marks": 1.0,
+                "title": "A",
+                "criteria": 463
+            }
+        ]
+    },
+    {
+        "id": 464,
+        "description": "Overall program correctness",
+        "is_ai_grading_available": false,
+        "title": "Criterion 7",
+        "program": 59,
+        "Ratings": [
+            {
+                "id": 890,
+                "description": "Problems are present in the code(eg: printing unnecessary strings, missing semicolons & braces, wrong/missing declarations, wrong header files)",
+                "marks": 0.0,
+                "title": "B",
+                "criteria": 464
+            },
+            {
+                "id": 889,
+                "description": "Common requirements  of a Program are correct - i.e. header (includes, using namespace, etc) main syntax variables declaration overall syntax",
+                "marks": 2.0,
+                "title": "A",
+                "criteria": 464
+            }
+        ]
+    }
+]

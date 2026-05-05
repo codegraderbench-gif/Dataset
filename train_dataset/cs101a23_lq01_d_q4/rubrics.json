@@ -1,0 +1,223 @@
+[
+    {
+        "id": 494,
+        "description": "Is fmod function returning value to main function",
+        "is_ai_grading_available": false,
+        "title": "Criterion 4",
+        "program": 24,
+        "Ratings": [
+            {
+                "id": 934,
+                "description": "if fmod function is not returning value correctly",
+                "marks": 0.0,
+                "title": "B",
+                "criteria": 494
+            },
+            {
+                "id": 933,
+                "description": "if fmod is returning value correctly to main function",
+                "marks": 1.0,
+                "title": "A",
+                "criteria": 494
+            }
+        ]
+    },
+    {
+        "id": 491,
+        "description": "Is modulo operation done in the function fmod (x,y) = x   t * y ?",
+        "is_ai_grading_available": false,
+        "title": "Criterion 1",
+        "program": 24,
+        "Ratings": [
+            {
+                "id": 928,
+                "description": "no seperate function is called or implemented directly in the main function",
+                "marks": 0.0,
+                "title": "B",
+                "criteria": 491
+            },
+            {
+                "id": 927,
+                "description": "if a separate function is called",
+                "marks": 1.0,
+                "title": "A",
+                "criteria": 491
+            }
+        ]
+    },
+    {
+        "id": 492,
+        "description": "is the loop is breaking using correct condition?",
+        "is_ai_grading_available": false,
+        "title": "Criterion 2",
+        "program": 24,
+        "Ratings": [
+            {
+                "id": 930,
+                "description": "loop is not getting ended or run for some fixed number of iterations",
+                "marks": 0.0,
+                "title": "B",
+                "criteria": 492
+            },
+            {
+                "id": 929,
+                "description": "if loop is getting break correctly using a correct condition",
+                "marks": 1.0,
+                "title": "A",
+                "criteria": 492
+            }
+        ]
+    },
+    {
+        "id": 495,
+        "description": "Quality and number of Comments",
+        "is_ai_grading_available": false,
+        "title": "Criterion 5",
+        "program": 24,
+        "Ratings": [
+            {
+                "id": 935,
+                "description": "Well Commented and Formatted",
+                "marks": 2.0,
+                "title": "A",
+                "criteria": 495
+            },
+            {
+                "id": 937,
+                "description": "Poor Comments and Formatting",
+                "marks": 0.0,
+                "title": "C",
+                "criteria": 495
+            },
+            {
+                "id": 936,
+                "description": "Ok Commented or Ok Formatted",
+                "marks": 1.0,
+                "title": "B",
+                "criteria": 495
+            }
+        ]
+    },
+    {
+        "id": 496,
+        "description": "Quality of variable names",
+        "is_ai_grading_available": false,
+        "title": "Criterion 6",
+        "program": 24,
+        "Ratings": [
+            {
+                "id": 940,
+                "description": "Poor Variable Names",
+                "marks": 0.0,
+                "title": "C",
+                "criteria": 496
+            },
+            {
+                "id": 939,
+                "description": "Ok Variable Names",
+                "marks": 1.0,
+                "title": "B",
+                "criteria": 496
+            },
+            {
+                "id": 938,
+                "description": "Good variable names",
+                "marks": 2.0,
+                "title": "A",
+                "criteria": 496
+            }
+        ]
+    },
+    {
+        "id": 497,
+        "description": "Overall program correctness",
+        "is_ai_grading_available": false,
+        "title": "Criterion 7",
+        "program": 24,
+        "Ratings": [
+            {
+                "id": 942,
+                "description": "Problems are present in the code(eg: printing unnecessary strings, missing semicolons & braces, wrong/missing declarations, wrong header files)",
+                "marks": 1.0,
+                "title": "B",
+                "criteria": 497
+            },
+            {
+                "id": 941,
+                "description": "\"Common requirements  of a Program are correct - i.e.\n \n- header (includes, using namespace, etc)\n- main syntax\n- variables declaration\n- overall syntax\"",
+                "marks": 2.0,
+                "title": "A",
+                "criteria": 497
+            }
+        ]
+    },
+    {
+        "id": 498,
+        "description": "Placeholder for extra marks to be given for any reason",
+        "is_ai_grading_available": false,
+        "title": "Criterion 8",
+        "program": 24,
+        "Ratings": [
+            {
+                "id": 944,
+                "description": "No reason for extra marks",
+                "marks": 0.0,
+                "title": "B",
+                "criteria": 498
+            },
+            {
+                "id": 943,
+                "description": "Modularity, Extra Functions Defined, some corrective marks for failed testcases",
+                "marks": 1.0,
+                "title": "A",
+                "criteria": 498
+            }
+        ]
+    },
+    {
+        "id": 499,
+        "description": "Placeholder for penalty to be given for any reason",
+        "is_ai_grading_available": false,
+        "title": "Criterion 9",
+        "program": 24,
+        "Ratings": [
+            {
+                "id": 946,
+                "description": "no penalty",
+                "marks": 0.0,
+                "title": "B",
+                "criteria": 499
+            },
+            {
+                "id": 945,
+                "description": "Maximum penalty",
+                "marks": -2.0,
+                "title": "A",
+                "criteria": 499
+            }
+        ]
+    },
+    {
+        "id": 493,
+        "description": "Is repeated subtraction approach is correctly implemented?",
+        "is_ai_grading_available": false,
+        "title": "Criterion 3",
+        "program": 24,
+        "Ratings": [
+            {
+                "id": 932,
+                "description": "if the repeated subtraction is not done in fmod function",
+                "marks": 0.0,
+                "title": "B",
+                "criteria": 493
+            },
+            {
+                "id": 931,
+                "description": "if repeatedly subtracting divisor from dividend is done correctly in fmod function",
+                "marks": 1.0,
+                "title": "A",
+                "criteria": 493
+            }
+        ]
+    }
+]

@@ -1,0 +1,221 @@
+[
+    {
+        "id": 507,
+        "description": "Placeholder for penalty to be given for any reason",
+        "is_ai_grading_available": false,
+        "title": "Criterion 8",
+        "program": 35,
+        "Ratings": [
+            {
+                "id": 963,
+                "description": "no penalty",
+                "marks": 0.0,
+                "title": "B",
+                "criteria": 507
+            },
+            {
+                "id": 962,
+                "description": "Maximum penalty",
+                "marks": -2.0,
+                "title": "A",
+                "criteria": 507
+            }
+        ]
+    },
+    {
+        "id": 506,
+        "description": "Placeholder for extra marks to be given for any reason",
+        "is_ai_grading_available": false,
+        "title": "Criterion 7",
+        "program": 35,
+        "Ratings": [
+            {
+                "id": 961,
+                "description": "No reason for extra marks",
+                "marks": 0.0,
+                "title": "B",
+                "criteria": 506
+            },
+            {
+                "id": 960,
+                "description": "Modularity, Extra Functions Defined, some corrective marks for failed testcases",
+                "marks": 1.0,
+                "title": "A",
+                "criteria": 506
+            }
+        ]
+    },
+    {
+        "id": 505,
+        "description": "Quality of variable names",
+        "is_ai_grading_available": false,
+        "title": "Criterion 6",
+        "program": 35,
+        "Ratings": [
+            {
+                "id": 959,
+                "description": "Poor Variable Names",
+                "marks": 0.0,
+                "title": "C",
+                "criteria": 505
+            },
+            {
+                "id": 958,
+                "description": "Ok Variable Names",
+                "marks": 1.0,
+                "title": "B",
+                "criteria": 505
+            },
+            {
+                "id": 957,
+                "description": "Good variable names",
+                "marks": 2.0,
+                "title": "A",
+                "criteria": 505
+            }
+        ]
+    },
+    {
+        "id": 504,
+        "description": "Quality and number of Comments",
+        "is_ai_grading_available": false,
+        "title": "Criterion 5",
+        "program": 35,
+        "Ratings": [
+            {
+                "id": 956,
+                "description": "Poor Comments and Formatting",
+                "marks": 0.0,
+                "title": "C",
+                "criteria": 504
+            },
+            {
+                "id": 955,
+                "description": "Ok Commented or Ok Formatted",
+                "marks": 1.0,
+                "title": "B",
+                "criteria": 504
+            },
+            {
+                "id": 954,
+                "description": "Well Commented and Formatted",
+                "marks": 2.0,
+                "title": "A",
+                "criteria": 504
+            }
+        ]
+    },
+    {
+        "id": 503,
+        "description": "Overall program correctness",
+        "is_ai_grading_available": false,
+        "title": "Criterion 4",
+        "program": 35,
+        "Ratings": [
+            {
+                "id": 953,
+                "description": "Problems are present in the code(eg: printing unnecessary strings, missing semicolons & braces, wrong/missing declarations, wrong header files)",
+                "marks": 1.0,
+                "title": "B",
+                "criteria": 503
+            },
+            {
+                "id": 952,
+                "description": "\"Common requirements  of a Program are correct - i.e.\n \n- header (includes, using namespace, etc)\n- main syntax\n- variables declaration\n- overall syntax\"",
+                "marks": 2.0,
+                "title": "A",
+                "criteria": 503
+            }
+        ]
+    },
+    {
+        "id": 502,
+        "description": "Is a loop is called and able to break correctly ?",
+        "is_ai_grading_available": false,
+        "title": "Criterion 3",
+        "program": 35,
+        "Ratings": [
+            {
+                "id": 951,
+                "description": "if no loop is identified in the code",
+                "marks": 0.0,
+                "title": "C",
+                "criteria": 502
+            },
+            {
+                "id": 950,
+                "description": "if  a  loop is called in the code",
+                "marks": 1.0,
+                "title": "B",
+                "criteria": 502
+            },
+            {
+                "id": 949,
+                "description": "if loop able to break correctly by comparing the difference of previous and updated x values and epsilon correctly?",
+                "marks": 2.0,
+                "title": "A",
+                "criteria": 502
+            }
+        ]
+    },
+    {
+        "id": 501,
+        "description": "Is x value updated correctly?",
+        "is_ai_grading_available": false,
+        "title": "Criterion 2",
+        "program": 35,
+        "Ratings": [
+            {
+                "id": 1791,
+                "description": "if x value is not correctly updated",
+                "marks": 0.0,
+                "title": "C",
+                "criteria": 501
+            },
+            {
+                "id": 948,
+                "description": "if x value is not correctly updated with small logical error",
+                "marks": 1.0,
+                "title": "B",
+                "criteria": 501
+            },
+            {
+                "id": 947,
+                "description": "if x value is updated using the babylonian formula (x + input_number / x) / 2 correctly",
+                "marks": 2.0,
+                "title": "A",
+                "criteria": 501
+            }
+        ]
+    },
+    {
+        "id": 182,
+        "description": "if standard libraries ( sqrt, pow) are used?",
+        "is_ai_grading_available": false,
+        "title": "Criterion 1",
+        "program": 35,
+        "Ratings": [
+            {
+                "id": 360,
+                "description": "if both standard C++  libraries were used",
+                "marks": 0.0,
+                "title": "C",
+                "criteria": 182
+            },
+            {
+                "id": 359,
+                "description": "if any one of the standard C++ libraries was used",
+                "marks": 1.0,
+                "title": "B",
+                "criteria": 182
+            },
+            {
+                "id": 358,
+                "description": "if no standard C++ library is used",
+                "marks": 2.0,
+                "title": "A",
+                "criteria": 182
+            }
+        ]
+    }
+]

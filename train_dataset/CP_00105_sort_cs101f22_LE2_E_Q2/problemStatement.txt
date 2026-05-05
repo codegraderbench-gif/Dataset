@@ -1,0 +1,32 @@
+Write a C++ program to take the number n and an array A of n numbers as input from the user. The program should then sort the array strictly using the method described below. 
+
+It should find the element with the minimum value. If it exists at index i1, the method swaps A[0] and A[i1].
+The method should then find the minimum element from A[1], A[2],..., A[n-1]. If this minimum exists at index i2, the method should swap A[1] and A[i2]. 
+The method proceeds in this fashion until the entire array is sorted.  
+In order to get credit, you are NOT allowed to deviate from this given algorithm. The program should print the sorted array with a space between adjacent elements. 
+
+Input Format
+Non-negative integer n and an array A of n elements
+
+
+Output Format
+Print the array elements after sorting, separated by spaces.
+
+
+Constraints
+n < 25
+
+
+Sample input and output
+Input
+
+7
+
+5 4 -7 11 -4 -8 10
+
+
+
+Output
+
+-8 -7 -4 4 5 10 11
+

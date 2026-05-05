@@ -1,0 +1,44 @@
+You are tasked with creating a special numbering pattern for a triangular grid of side length n.
+
+The triangle is formed using rows such that:
+- The first row has n elements.
+- The second row has n - 1 elements.
+- The third row has n - 2 elements.
+- ...
+- The last row has 1 element.
+
+Your job is to fill this triangular grid with integers starting from 01, following a unique diagonal numbering pattern.
+
+Numbering Rules
+
+1. Start from the top-left element of the triangle with 01.
+2. Fill the numbers diagonally downward while moving to the right.
+3. Each diagonal starts from the top row and moves down toward the bottom-left of the triangle.
+4. Filling must stay within the valid triangular bounds.
+
+Hint
+
+In each row, the difference between two consecutive entries increases by 1 with each step. The same rule applies to each column.
+
+Input
+
+An integer n, representing the side length of the triangle.
+
+Output
+
+Print n lines.
+The i-th line contains n - i + 1 integers corresponding to the i-th row of the triangle.
+
+Assumptions on Input
+
+1 <= n <= 13
+
+Note
+
+- Do not print any extra messages such as:
+  cout << "Enter a number"
+  cout << "The computed answer is"
+- Use cout only to print the computed final output.
+- Do not print unnecessary spaces.
+- Do not hard-code the solution.
+- If any test case passes by simply printing with cout and without logic, marks will not be awarded.

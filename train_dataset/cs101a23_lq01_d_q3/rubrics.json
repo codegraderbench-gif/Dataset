@@ -1,0 +1,338 @@
+[
+    {
+        "id": 569,
+        "description": "is division of complex numbers is correct implemented?",
+        "is_ai_grading_available": false,
+        "title": "Criterion 8",
+        "program": 30,
+        "Ratings": [
+            {
+                "id": 1097,
+                "description": "if the division of complex numbers is not correctly written",
+                "marks": 0.0,
+                "title": "B",
+                "criteria": 569
+            },
+            {
+                "id": 1096,
+                "description": "if division of complex numbers is correctly written",
+                "marks": 1.0,
+                "title": "A",
+                "criteria": 569
+            }
+        ]
+    },
+    {
+        "id": 572,
+        "description": "Quality of variable names",
+        "is_ai_grading_available": false,
+        "title": "Criterion 11",
+        "program": 30,
+        "Ratings": [
+            {
+                "id": 1135,
+                "description": "Poor Variable Names",
+                "marks": 0.0,
+                "title": "C",
+                "criteria": 572
+            },
+            {
+                "id": 1103,
+                "description": "Ok Variable Names",
+                "marks": 1.0,
+                "title": "B",
+                "criteria": 572
+            },
+            {
+                "id": 1102,
+                "description": "Good variable names",
+                "marks": 2.0,
+                "title": "A",
+                "criteria": 572
+            }
+        ]
+    },
+    {
+        "id": 567,
+        "description": "is multiplication of complex numbers is correct implemented?",
+        "is_ai_grading_available": false,
+        "title": "Criterion 6",
+        "program": 30,
+        "Ratings": [
+            {
+                "id": 1093,
+                "description": "if the multiplication function is not correctly written",
+                "marks": 0.0,
+                "title": "B",
+                "criteria": 567
+            },
+            {
+                "id": 1092,
+                "description": "if muliplication of complex numbers is correctly written",
+                "marks": 1.0,
+                "title": "A",
+                "criteria": 567
+            }
+        ]
+    },
+    {
+        "id": 566,
+        "description": "if multiplication takes place if M is passed as input",
+        "is_ai_grading_available": false,
+        "title": "Criterion 5",
+        "program": 30,
+        "Ratings": [
+            {
+                "id": 1091,
+                "description": "if any other function executed other than multiplication",
+                "marks": 0.0,
+                "title": "B",
+                "criteria": 566
+            },
+            {
+                "id": 1090,
+                "description": "if multiplication takes place correctly if M is passed as an input argument",
+                "marks": 1.0,
+                "title": "A",
+                "criteria": 566
+            }
+        ]
+    },
+    {
+        "id": 574,
+        "description": "Placeholder for penalty to be given for any reason",
+        "is_ai_grading_available": false,
+        "title": "Criterion 13",
+        "program": 30,
+        "Ratings": [
+            {
+                "id": 1107,
+                "description": "no penalty",
+                "marks": 0.0,
+                "title": "B",
+                "criteria": 574
+            },
+            {
+                "id": 1106,
+                "description": "Maximum penalty",
+                "marks": -1.0,
+                "title": "A",
+                "criteria": 574
+            }
+        ]
+    },
+    {
+        "id": 564,
+        "description": "is subtraction taking place if S is passed as input",
+        "is_ai_grading_available": false,
+        "title": "Criterion 3",
+        "program": 30,
+        "Ratings": [
+            {
+                "id": 1087,
+                "description": "if any other function executed other than subtraction",
+                "marks": 0.0,
+                "title": "B",
+                "criteria": 564
+            },
+            {
+                "id": 1086,
+                "description": "if subtraction is taking place correctly if S is passed as input argument",
+                "marks": 1.0,
+                "title": "A",
+                "criteria": 564
+            }
+        ]
+    },
+    {
+        "id": 570,
+        "description": "Overall program correctness",
+        "is_ai_grading_available": false,
+        "title": "Criterion 9",
+        "program": 30,
+        "Ratings": [
+            {
+                "id": 1099,
+                "description": "Problems are present in the code(eg: printing unnecessary strings, missing semicolons & braces, wrong/missing declarations, wrong header files)",
+                "marks": 1.0,
+                "title": "B",
+                "criteria": 570
+            },
+            {
+                "id": 1098,
+                "description": "\"Common requirements  of a Program are correct - i.e.\n \n- header (includes, using namespace, etc)\n- main syntax\n- variables declaration\n- overall syntax\"",
+                "marks": 2.0,
+                "title": "A",
+                "criteria": 570
+            }
+        ]
+    },
+    {
+        "id": 573,
+        "description": "Placeholder for extra marks to be given for any reason",
+        "is_ai_grading_available": false,
+        "title": "Criterion 12",
+        "program": 30,
+        "Ratings": [
+            {
+                "id": 1105,
+                "description": "No reason for extra marks",
+                "marks": 0.0,
+                "title": "B",
+                "criteria": 573
+            },
+            {
+                "id": 1104,
+                "description": "Modularity, Extra Functions Defined, some corrective marks for failed testcases",
+                "marks": 1.0,
+                "title": "A",
+                "criteria": 573
+            }
+        ]
+    },
+    {
+        "id": 565,
+        "description": "is subtraction of complex numbers is correct implemented?",
+        "is_ai_grading_available": false,
+        "title": "Criterion 4",
+        "program": 30,
+        "Ratings": [
+            {
+                "id": 1089,
+                "description": "if the subtraction function is not correctly written",
+                "marks": 0.0,
+                "title": "B",
+                "criteria": 565
+            },
+            {
+                "id": 1088,
+                "description": "if subtraction function of complex numbers is correctly written",
+                "marks": 1.0,
+                "title": "A",
+                "criteria": 565
+            }
+        ]
+    },
+    {
+        "id": 568,
+        "description": "if division takes place if D is passed as input",
+        "is_ai_grading_available": false,
+        "title": "Criterion 7",
+        "program": 30,
+        "Ratings": [
+            {
+                "id": 1095,
+                "description": "if any other function executed other than division",
+                "marks": 0.0,
+                "title": "B",
+                "criteria": 568
+            },
+            {
+                "id": 1094,
+                "description": "if division takes place correctly if D is passed",
+                "marks": 1.0,
+                "title": "A",
+                "criteria": 568
+            }
+        ]
+    },
+    {
+        "id": 563,
+        "description": "is addition of complex numbers is correct implemented?",
+        "is_ai_grading_available": false,
+        "title": "Criterion 2",
+        "program": 30,
+        "Ratings": [
+            {
+                "id": 1085,
+                "description": "if the addition is not correctly written",
+                "marks": 0.0,
+                "title": "B",
+                "criteria": 563
+            },
+            {
+                "id": 1084,
+                "description": "if addition of complex numbers is correctly written",
+                "marks": 1.0,
+                "title": "A",
+                "criteria": 563
+            }
+        ]
+    },
+    {
+        "id": 571,
+        "description": "Quality and number of Comments",
+        "is_ai_grading_available": false,
+        "title": "Criterion 10",
+        "program": 30,
+        "Ratings": [
+            {
+                "id": 1134,
+                "description": "Poor Comments and Formatting",
+                "marks": 0.0,
+                "title": "C",
+                "criteria": 571
+            },
+            {
+                "id": 1101,
+                "description": "Ok Commented or Ok Formatted",
+                "marks": 1.0,
+                "title": "B",
+                "criteria": 571
+            },
+            {
+                "id": 1100,
+                "description": "Well Commented and Formatted",
+                "marks": 2.0,
+                "title": "A",
+                "criteria": 571
+            }
+        ]
+    },
+    {
+        "id": 562,
+        "description": "if addition takes place if A is passed as input",
+        "is_ai_grading_available": false,
+        "title": "Criterion 1",
+        "program": 30,
+        "Ratings": [
+            {
+                "id": 1083,
+                "description": "if any other function executed other than addition",
+                "marks": 0.0,
+                "title": "B",
+                "criteria": 562
+            },
+            {
+                "id": 1082,
+                "description": "if addition takes place correctly if A is passed as input argument",
+                "marks": 1.0,
+                "title": "A",
+                "criteria": 562
+            }
+        ]
+    },
+    {
+        "id": 854,
+        "description": "is the code checking whether the real and imaginary parts are zero or not for division operation?",
+        "is_ai_grading_available": false,
+        "title": "Criterion 14",
+        "program": 30,
+        "Ratings": [
+            {
+                "id": 1793,
+                "description": "if the code submission is not checking",
+                "marks": 0.0,
+                "title": "B",
+                "criteria": 854
+            },
+            {
+                "id": 1792,
+                "description": "if the code submission is checking the above case",
+                "marks": 1.0,
+                "title": "A",
+                "criteria": 854
+            }
+        ]
+    }
+]

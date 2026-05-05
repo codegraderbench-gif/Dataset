@@ -1,0 +1,82 @@
+Criterion Title,Criterion 12,Criterion 12,Criterion 11,Criterion 11,Criterion 10,Criterion 10,Criterion 10,Criterion 9,Criterion 9,Criterion 9,Criterion 8,Criterion 8,Criterion 7,Criterion 7,Criterion 7,Criterion 6,Criterion 6,Criterion 5,Criterion 5,Criterion 4,Criterion 4,Criterion 3,Criterion 3,Criterion 2,Criterion 2,Criterion 1,Criterion 1
+Criterion Description,Placeholder for penalty to be given for any reason	,Placeholder for penalty to be given for any reason	,Placeholder for extra marks to be given for any reason	,Placeholder for extra marks to be given for any reason	,Quality of variable names		,Quality of variable names		,Quality of variable names		,Quality and number of Comments 		,Quality and number of Comments 		,Quality and number of Comments 		,Overall program correctness	,Overall program correctness	,calculation of final decimal number in main function by adding outputs from two functions		,calculation of final decimal number in main function by adding outputs from two functions		,calculation of final decimal number in main function by adding outputs from two functions		,is the decimal number correctly calculated?	,is the decimal number correctly calculated?	,is each digit of fractional part of binary representation is correctly extracted	,is each digit of fractional part of binary representation is correctly extracted	,is a seperate function called for binary fractional part ?	,is a seperate function called for binary fractional part ?	,is the decimal number correctly calculated?	,is the decimal number correctly calculated?	,is each digit of binary representation is correctly extracted	,is each digit of binary representation is correctly extracted	,is a seperate function called for binary integer part ?	,is a seperate function called for binary integer part ?	
+Rating Title,B,A,B,A,C,B,A,C,B,A,B,A,C,B,A,B,A,B,A,B,A,B,A,B,A,B,A
+Rating Description,no penalty,Maximum penalty,No reason for extra marks,"Modularity, Extra Functions Defined, some corrective marks for failed testcases",Poor Variable Names,Ok Variable Names,Good variable names,Poor Comments and Formatting,Ok Commented or Ok Formatted,Well Commented and Formatted,"Problems are present in the code(eg: printing unnecessary strings, missing semicolons & braces, wrong/missing declarations, wrong header files)","""Common requirements  of a Program are correct - i.e.
+ 
+- header (includes, using namespace, etc)
+- main syntax
+- variables declaration
+- overall syntax""",if addition of integer and fractional part is not done,if integer and fractional parts are called in main function but final answer is wrong,if integer and fractional parts are called in main function and added to give correct decimal number,if multiplication of digit with powers of two was wrongly done,if extracted digits are multiplied with negative powers of two to get correct decimal number ,if each digit is not correctly extracted ,if each digit is correctly extracted using modulo 10,if seperate function is not called or directly written in main function ,if a seperate function is called and returned the value to main function,if multiplication of digit with powers of two was wrongly done,if extracted digits are multiplied with powers of two to get correct decimal number ,if each digit is not correctly extracted ,if each digit is correctly extracted using modulo 10,if seperate function is not called or directly written in main function ,if a seperate function is called and returned the value to main function
+Rating marks,0.0,-2.0,0.0,1.0,0.0,1.0,2.0,0.0,1.0,2.0,1.0,2.0,0.0,1.0,2.0,0.0,1.0,0.0,1.0,0.0,1.0,0.0,1.0,0.0,1.0,0.0,1.0
+Student,is rated,is rated,is rated,is rated,is rated,is rated,is rated,is rated,is rated,is rated,is rated,is rated,is rated,is rated,is rated,is rated,is rated,is rated,is rated,is rated,is rated,is rated,is rated,is rated,is rated,is rated,is rated
+76b9558@dummy.com,1,0,1,0,1,0,0,1,0,0,1,0,1,0,0,1,0,1,0,1,0,1,0,1,0,1,0
+76b9622@dummy.com,1,0,1,0,1,0,0,1,0,0,0,1,1,0,0,1,0,1,0,1,0,1,0,1,0,1,0
+76b9559@dummy.com,1,0,1,0,1,0,0,1,0,0,0,1,1,0,0,0,1,0,1,1,0,1,0,0,1,1,0
+76b9673@dummy.com,1,0,1,0,1,0,0,1,0,0,1,0,1,0,0,1,0,1,0,1,0,1,0,1,0,1,0
+76b8798@dummy.com,1,0,1,0,1,0,0,1,0,0,0,1,0,1,0,1,0,1,0,0,1,1,0,1,0,0,1
+76b9639@dummy.com,1,0,1,0,1,0,0,1,0,0,1,0,1,0,0,1,0,1,0,1,0,1,0,1,0,1,0
+76b9581@dummy.com,1,0,1,0,1,0,0,1,0,0,1,0,1,0,0,1,0,1,0,1,0,1,0,1,0,1,0
+76b9620@dummy.com,1,0,1,0,0,1,0,1,0,0,0,1,0,0,1,0,1,1,0,0,1,0,1,0,1,0,1
+76b9605@dummy.com,1,0,1,0,1,0,0,1,0,0,0,1,0,1,0,1,0,1,0,0,1,1,0,1,0,0,1
+76b9564@dummy.com,1,0,1,0,1,0,0,1,0,0,1,0,1,0,0,1,0,1,0,1,0,1,0,1,0,1,0
+76b9560@dummy.com,1,0,1,0,0,1,0,1,0,0,0,1,0,0,1,0,1,0,1,0,1,0,1,0,1,0,1
+76b8790@dummy.com,1,0,1,0,1,0,0,1,0,0,0,1,1,0,0,1,0,1,0,1,0,0,1,0,1,1,0
+76b8793@dummy.com,1,0,1,0,1,0,0,1,0,0,0,1,1,0,0,1,0,1,0,1,0,1,0,1,0,1,0
+76b9691@dummy.com,1,0,1,0,0,0,1,1,0,0,0,1,0,0,1,0,1,0,1,0,1,0,1,0,1,0,1
+76b9644@dummy.com,1,0,1,0,1,0,0,1,0,0,1,0,1,0,0,1,0,1,0,1,0,1,0,1,0,1,0
+76b9563@dummy.com,1,0,1,0,0,0,1,1,0,0,1,0,0,1,0,1,0,0,1,0,1,0,1,0,1,0,1
+76b9588@dummy.com,1,0,1,0,1,0,0,1,0,0,1,0,1,0,0,1,0,1,0,1,0,1,0,1,0,1,0
+76b8778@dummy.com,1,0,1,0,0,1,0,1,0,0,0,1,0,0,1,1,0,0,1,1,0,0,1,0,1,0,1
+76b9582@dummy.com,1,0,1,0,0,1,0,1,0,0,1,0,0,0,1,1,0,0,1,0,1,0,1,0,1,0,1
+76b9586@dummy.com,1,0,1,0,1,0,0,1,0,0,1,0,1,0,0,1,0,1,0,1,0,1,0,1,0,1,0
+76b8789@dummy.com,1,0,1,0,0,0,1,1,0,0,0,1,1,0,0,0,1,0,1,1,0,0,1,0,1,1,0
+76b8786@dummy.com,1,0,1,0,0,1,0,0,0,1,0,1,0,1,0,1,0,1,0,0,1,0,1,0,1,0,1
+76b9576@dummy.com,1,0,1,0,0,1,0,1,0,0,0,1,0,1,0,1,0,1,0,0,1,0,1,0,1,0,1
+76b9687@dummy.com,1,0,1,0,0,1,0,1,0,0,0,1,0,0,1,0,1,0,1,0,1,0,1,0,1,0,1
+76b9631@dummy.com,1,0,0,1,0,0,1,1,0,0,1,0,0,0,1,0,1,0,1,0,1,0,1,0,1,0,1
+76b9589@dummy.com,1,0,1,0,0,1,0,1,0,0,0,1,1,0,0,1,0,1,0,1,0,0,1,0,1,1,0
+76b9562@dummy.com,1,0,1,0,1,0,0,1,0,0,1,0,1,0,0,1,0,1,0,1,0,1,0,1,0,1,0
+76b9666@dummy.com,1,0,1,0,0,1,0,1,0,0,0,1,1,0,0,1,0,1,0,1,0,0,1,0,1,1,0
+76b9688@dummy.com,1,0,0,1,0,0,1,1,0,0,0,1,1,0,0,1,0,0,1,1,0,0,1,0,1,1,0
+76b9686@dummy.com,1,0,1,0,0,0,1,1,0,0,0,1,0,1,0,0,1,1,0,0,1,0,1,0,1,0,1
+76b9680@dummy.com,1,0,1,0,0,1,0,1,0,0,0,1,1,0,0,1,0,1,0,1,0,1,0,1,0,1,0
+76b8796@dummy.com,0,1,1,0,0,0,1,1,0,0,0,1,1,0,0,1,0,1,0,1,0,0,1,0,1,1,0
+76b9693@dummy.com,1,0,1,0,1,0,0,1,0,0,1,0,1,0,0,1,0,1,0,1,0,1,0,1,0,1,0
+76b9573@dummy.com,1,0,1,0,1,0,0,1,0,0,0,1,1,0,0,1,0,1,0,1,0,1,0,1,0,0,1
+76b9648@dummy.com,1,0,1,0,0,0,1,1,0,0,0,1,0,0,1,0,1,0,1,0,1,0,1,0,1,0,1
+76b9606@dummy.com,1,0,1,0,1,0,0,1,0,0,0,1,0,1,0,1,0,1,0,0,1,0,1,0,1,0,1
+76b9617@dummy.com,1,0,0,1,0,1,0,1,0,0,0,1,0,0,1,1,0,0,1,1,0,0,1,0,1,0,1
+76b9694@dummy.com,0,1,1,0,1,0,0,1,0,0,0,1,0,1,0,1,0,1,0,0,1,0,1,0,1,0,1
+76b9556@dummy.com,0,1,1,0,0,1,0,1,0,0,0,1,0,1,0,1,0,1,0,0,1,0,1,0,1,0,1
+76b9587@dummy.com,1,0,1,0,1,0,0,1,0,0,1,0,1,0,0,1,0,1,0,1,0,1,0,1,0,1,0
+76b8795@dummy.com,1,0,1,0,0,1,0,1,0,0,1,0,1,0,0,1,0,1,0,1,0,1,0,1,0,1,0
+76b9591@dummy.com,1,0,1,0,1,0,0,1,0,0,1,0,1,0,0,1,0,1,0,1,0,1,0,1,0,1,0
+76b9596@dummy.com,1,0,1,0,1,0,0,1,0,0,1,0,1,0,0,1,0,1,0,1,0,1,0,1,0,1,0
+76b8791@dummy.com,1,0,1,0,0,1,0,1,0,0,0,1,0,1,0,1,0,1,0,0,1,1,0,1,0,0,1
+76b8788@dummy.com,1,0,1,0,0,0,1,1,0,0,0,1,0,0,1,0,1,0,1,0,1,0,1,0,1,0,1
+76b9553@dummy.com,0,1,1,0,1,0,0,1,0,0,0,1,1,0,0,1,0,1,0,1,0,1,0,1,0,1,0
+76b9646@dummy.com,1,0,1,0,0,0,1,1,0,0,0,1,1,0,0,0,1,0,1,1,0,0,1,0,1,0,1
+76b9685@dummy.com,1,0,1,0,0,0,1,1,0,0,1,0,0,1,0,1,0,0,1,0,1,0,1,0,1,0,1
+76b9630@dummy.com,1,0,1,0,1,0,0,0,1,0,0,1,0,0,1,0,1,0,1,0,1,0,1,0,1,0,1
+76b8780@dummy.com,1,0,1,0,0,1,0,1,0,0,0,1,0,0,1,0,1,0,1,0,1,0,1,1,0,0,1
+76b9598@dummy.com,1,0,0,1,0,0,1,1,0,0,1,0,0,0,1,0,1,0,1,0,1,0,1,0,1,0,1
+76b9629@dummy.com,1,0,1,0,0,0,1,1,0,0,0,1,1,0,0,1,0,0,1,1,0,0,1,0,1,1,0
+76b9610@dummy.com,1,0,1,0,0,1,0,1,0,0,0,1,1,0,0,1,0,0,1,1,0,1,0,0,1,1,0
+76b9645@dummy.com,1,0,1,0,0,0,1,1,0,0,0,1,0,0,1,0,1,0,1,0,1,0,1,0,1,0,1
+76b9602@dummy.com,1,0,0,1,0,1,0,1,0,0,1,0,0,0,1,0,1,0,1,0,1,0,1,0,1,0,1
+76b9611@dummy.com,1,0,1,0,0,1,0,1,0,0,0,1,0,0,1,0,1,0,1,0,1,0,1,0,1,0,1
+77b9070@dummy.com,1,0,1,0,1,0,0,1,0,0,1,0,1,0,0,1,0,1,0,1,0,1,0,1,0,1,0
+76b9674@dummy.com,1,0,1,0,0,0,1,1,0,0,0,1,0,0,1,0,1,0,1,0,1,0,1,0,1,0,1
+76b8797@dummy.com,1,0,1,0,0,1,0,1,0,0,0,1,0,1,0,0,1,0,1,0,1,1,0,0,1,0,1
+76b9552@dummy.com,1,0,0,1,0,1,0,1,0,0,0,1,1,0,0,0,1,1,0,0,1,0,1,0,1,0,1
+76b9580@dummy.com,1,0,1,0,1,0,0,1,0,0,0,1,1,0,0,1,0,1,0,1,0,1,0,1,0,1,0
+76b8794@dummy.com,1,0,0,1,0,0,1,1,0,0,0,1,0,0,1,0,1,0,1,0,1,0,1,0,1,0,1
+76b9632@dummy.com,1,0,1,0,0,0,1,1,0,0,0,1,1,0,0,0,1,0,1,1,0,0,1,0,1,1,0
+76b9652@dummy.com,1,0,1,0,0,1,0,1,0,0,0,1,0,0,1,0,1,0,1,0,1,0,1,0,1,0,1
+76b9621@dummy.com,1,0,1,0,1,0,0,1,0,0,1,0,1,0,0,1,0,1,0,1,0,1,0,1,0,1,0
+76b9593@dummy.com,1,0,1,0,1,0,0,1,0,0,1,0,1,0,0,1,0,1,0,1,0,1,0,1,0,1,0
+76b9647@dummy.com,1,0,0,1,0,1,0,1,0,0,0,1,1,0,0,0,1,0,1,1,0,0,1,0,1,0,1
+76b9595@dummy.com,1,0,1,0,0,1,0,1,0,0,0,1,1,0,0,1,0,1,0,0,1,1,0,1,0,1,0
+76b9567@dummy.com,1,0,1,0,1,0,0,1,0,0,1,0,1,0,0,1,0,1,0,1,0,0,1,0,1,0,1
+76b8792@dummy.com,1,0,1,0,0,0,1,1,0,0,0,1,1,0,0,0,1,0,1,1,0,0,1,0,1,1,0
+76b9568@dummy.com,1,0,1,0,1,0,0,1,0,0,0,1,0,0,1,1,0,0,1,0,1,0,1,0,1,0,1

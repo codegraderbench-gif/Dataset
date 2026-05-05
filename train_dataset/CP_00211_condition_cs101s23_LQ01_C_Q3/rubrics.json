@@ -1,0 +1,253 @@
+[
+    {
+        "id": 114,
+        "description": "Quality and number of comments",
+        "is_ai_grading_available": false,
+        "title": "Comments",
+        "program": 53,
+        "Ratings": [
+            {
+                "id": 236,
+                "description": "Ok Commented",
+                "marks": 1.0,
+                "title": "B",
+                "criteria": 114
+            },
+            {
+                "id": 237,
+                "description": "Poor or No comments",
+                "marks": 0.0,
+                "title": "C",
+                "criteria": 114
+            },
+            {
+                "id": 235,
+                "description": "Well Commented",
+                "marks": 2.0,
+                "title": "A",
+                "criteria": 114
+            }
+        ]
+    },
+    {
+        "id": 149,
+        "description": "zero",
+        "is_ai_grading_available": false,
+        "title": "criterion 7",
+        "program": 53,
+        "Ratings": [
+            {
+                "id": 321,
+                "description": "Correctly Implemented",
+                "marks": 1.0,
+                "title": "A",
+                "criteria": 149
+            },
+            {
+                "id": 322,
+                "description": "Not implemented correctly",
+                "marks": 0.0,
+                "title": "B",
+                "criteria": 149
+            }
+        ]
+    },
+    {
+        "id": 115,
+        "description": "Quality of variable names",
+        "is_ai_grading_available": false,
+        "title": "Variable Names",
+        "program": 53,
+        "Ratings": [
+            {
+                "id": 239,
+                "description": "Ok Variable Name",
+                "marks": 1.0,
+                "title": "B",
+                "criteria": 115
+            },
+            {
+                "id": 277,
+                "description": "Poor Variable Names",
+                "marks": 0.0,
+                "title": "C",
+                "criteria": 115
+            },
+            {
+                "id": 238,
+                "description": "good variable names",
+                "marks": 2.0,
+                "title": "A",
+                "criteria": 115
+            }
+        ]
+    },
+    {
+        "id": 113,
+        "description": "(some expression calculation, looks like for checking use of if conditions)",
+        "is_ai_grading_available": false,
+        "title": "criterion 1",
+        "program": 53,
+        "Ratings": [
+            {
+                "id": 234,
+                "description": "No Extra Things",
+                "marks": 0.0,
+                "title": "B",
+                "criteria": 113
+            },
+            {
+                "id": 233,
+                "description": "Modularity, Extra Functions Defined",
+                "marks": 1.0,
+                "title": "A",
+                "criteria": 113
+            }
+        ]
+    },
+    {
+        "id": 143,
+        "description": "Eg Use of functions beyond what was instructed or any other nice quality",
+        "is_ai_grading_available": false,
+        "title": "Any Other Code Quality",
+        "program": 53,
+        "Ratings": [
+            {
+                "id": 316,
+                "description": "Some extra nice qualities",
+                "marks": 1.0,
+                "title": "A",
+                "criteria": 143
+            },
+            {
+                "id": 317,
+                "description": "Nothing extra",
+                "marks": 0.0,
+                "title": "B",
+                "criteria": 143
+            }
+        ]
+    },
+    {
+        "id": 129,
+        "description": "Correct I/O incl. Format",
+        "is_ai_grading_available": false,
+        "title": "criterion 2",
+        "program": 53,
+        "Ratings": [
+            {
+                "id": 279,
+                "description": "Error in I/O",
+                "marks": 0.0,
+                "title": "B",
+                "criteria": 129
+            },
+            {
+                "id": 280,
+                "description": "",
+                "marks": 0.0,
+                "title": "Untitled Rating",
+                "criteria": 129
+            },
+            {
+                "id": 278,
+                "description": "I/O Handled correctly",
+                "marks": 1.0,
+                "title": "A",
+                "criteria": 129
+            }
+        ]
+    },
+    {
+        "id": 130,
+        "description": "Negative Even",
+        "is_ai_grading_available": false,
+        "title": "criterion 3",
+        "program": 53,
+        "Ratings": [
+            {
+                "id": 281,
+                "description": "Correctly Implemented",
+                "marks": 1.0,
+                "title": "A",
+                "criteria": 130
+            },
+            {
+                "id": 282,
+                "description": "Not Implemented Correctly",
+                "marks": 0.0,
+                "title": "B",
+                "criteria": 130
+            }
+        ]
+    },
+    {
+        "id": 131,
+        "description": "Negative Odd",
+        "is_ai_grading_available": false,
+        "title": "criterion 4",
+        "program": 53,
+        "Ratings": [
+            {
+                "id": 283,
+                "description": "Correctly Implemented",
+                "marks": 1.0,
+                "title": "A",
+                "criteria": 131
+            },
+            {
+                "id": 284,
+                "description": "Not Implemented Correctly",
+                "marks": 0.0,
+                "title": "B",
+                "criteria": 131
+            }
+        ]
+    },
+    {
+        "id": 132,
+        "description": "Positive Even",
+        "is_ai_grading_available": false,
+        "title": "criterion 5",
+        "program": 53,
+        "Ratings": [
+            {
+                "id": 285,
+                "description": "Correctly Implemented",
+                "marks": 1.0,
+                "title": "A",
+                "criteria": 132
+            },
+            {
+                "id": 286,
+                "description": "Not Implemented Correctly",
+                "marks": 0.0,
+                "title": "B",
+                "criteria": 132
+            }
+        ]
+    },
+    {
+        "id": 133,
+        "description": "Positive Odd",
+        "is_ai_grading_available": false,
+        "title": "criterion 6",
+        "program": 53,
+        "Ratings": [
+            {
+                "id": 287,
+                "description": "Correctly Implemented",
+                "marks": 1.0,
+                "title": "A",
+                "criteria": 133
+            },
+            {
+                "id": 288,
+                "description": "Not Implemented Correctly",
+                "marks": 0.0,
+                "title": "B",
+                "criteria": 133
+            }
+        ]
+    }
+]

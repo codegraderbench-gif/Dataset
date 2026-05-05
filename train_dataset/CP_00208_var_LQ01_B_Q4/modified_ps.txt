@@ -1,0 +1,1 @@
+The problem statement is to compute the value of nCr, where n and r are input values. The naive approach is to calculate the factorial of n, r, and n-r and then compute the result using the formulae above. However, this approach may result in overflow due to the limitation of the size of data type. The solution is to use long double data type to avoid overflow.
